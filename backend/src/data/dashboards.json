@@ -1,0 +1,3746 @@
+{
+  "dashboard_1757678589433": {
+    "user_id": "test123",
+    "timestamp": "2025-09-12T12:03:09.433Z",
+    "dashboard_id": "dashboard_1757678589433",
+    "profile_summary": "Based on your survey responses, we've identified several career paths that align with your interests and skills.",
+    "recommended_careers": [
+      {
+        "career_name": "Software Developer",
+        "match_percent": 75,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "Junior Developer",
+          "Frontend Developer",
+          "Backend Developer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Programming",
+            "gap_level": 30,
+            "how_to_close": "Take online coding courses and build projects"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 300000,
+          "high": 800000
+        },
+        "demand_score": 85,
+        "remote_ratio": 70,
+        "stress_level": 60,
+        "work_life_balance": 70,
+        "pros": [
+          "High demand",
+          "Good salary",
+          "Remote work options"
+        ],
+        "cons": [
+          "Long hours",
+          "Constant learning required"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Full Stack Development Course",
+            "url_search_keywords": [
+              "full stack development course",
+              "web development bootcamp"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "udemy.com",
+              "freecodecamp.org"
+            ],
+            "credibility_hint": "platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Software Developer",
+      "match_percent": 75
+    },
+    "timeline_to_entry_months": 6,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments",
+        "Build portfolio projects"
+      ]
+    },
+    "localization_keys": {},
+    "accessibility_recommendations": {},
+    "created_at": "2025-09-12T12:03:09.441Z"
+  },
+  "dashboard_1757679443886": {
+    "user_id": "user_1757669342108",
+    "timestamp": "2025-09-12T12:17:23.886Z",
+    "dashboard_id": "dashboard_1757679443886",
+    "profile_summary": "Based on your survey responses, we've identified several career paths that align with your interests and skills.",
+    "recommended_careers": [
+      {
+        "career_name": "Software Developer",
+        "match_percent": 75,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "Junior Developer",
+          "Frontend Developer",
+          "Backend Developer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Programming",
+            "gap_level": 30,
+            "how_to_close": "Take online coding courses and build projects"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 300000,
+          "high": 800000
+        },
+        "demand_score": 85,
+        "remote_ratio": 70,
+        "stress_level": 60,
+        "work_life_balance": 70,
+        "pros": [
+          "High demand",
+          "Good salary",
+          "Remote work options"
+        ],
+        "cons": [
+          "Long hours",
+          "Constant learning required"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Full Stack Development Course",
+            "url_search_keywords": [
+              "full stack development course",
+              "web development bootcamp"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "udemy.com",
+              "freecodecamp.org"
+            ],
+            "credibility_hint": "platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Software Developer",
+      "match_percent": 75
+    },
+    "timeline_to_entry_months": 6,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments",
+        "Build portfolio projects"
+      ]
+    },
+    "localization_keys": {},
+    "accessibility_recommendations": {},
+    "created_at": "2025-09-12T12:17:23.911Z"
+  },
+  "dashboard_1757693361841": {
+    "user_id": "test_user_123",
+    "timestamp": "2025-09-12T16:09:21.841Z",
+    "dashboard_id": "dashboard_1757693361841",
+    "profile_summary": "Based on your survey responses, we've identified several career paths that align with your interests and skills.",
+    "recommended_careers": [
+      {
+        "career_name": "Software Developer",
+        "match_percent": 75,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "Junior Developer",
+          "Frontend Developer",
+          "Backend Developer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Programming",
+            "gap_level": 30,
+            "how_to_close": "Take online coding courses and build projects"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 300000,
+          "high": 800000
+        },
+        "demand_score": 85,
+        "remote_ratio": 70,
+        "stress_level": 60,
+        "work_life_balance": 70,
+        "pros": [
+          "High demand",
+          "Good salary",
+          "Remote work options"
+        ],
+        "cons": [
+          "Long hours",
+          "Constant learning required"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Full Stack Development Course",
+            "url_search_keywords": [
+              "full stack development course",
+              "web development bootcamp"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "udemy.com",
+              "freecodecamp.org"
+            ],
+            "credibility_hint": "platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Software Developer",
+      "match_percent": 75
+    },
+    "timeline_to_entry_months": 6,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments",
+        "Build portfolio projects"
+      ]
+    },
+    "localization_keys": {},
+    "accessibility_recommendations": {},
+    "created_at": "2025-09-12T16:09:21.842Z"
+  },
+  "dashboard_1757697172660": {
+    "user_id": "test_dashboard_user",
+    "timestamp": "2025-09-12T17:12:52.660Z",
+    "dashboard_id": "dashboard_1757697172660",
+    "profile_summary": "Based on your survey responses, we've identified several career paths that align with your interests and skills.",
+    "recommended_careers": [
+      {
+        "career_name": "Software Developer",
+        "match_percent": 75,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "Junior Developer",
+          "Frontend Developer",
+          "Backend Developer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Programming",
+            "gap_level": 30,
+            "how_to_close": "Take online coding courses and build projects"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 300000,
+          "high": 800000
+        },
+        "demand_score": 85,
+        "remote_ratio": 70,
+        "stress_level": 60,
+        "work_life_balance": 70,
+        "pros": [
+          "High demand",
+          "Good salary",
+          "Remote work options"
+        ],
+        "cons": [
+          "Long hours",
+          "Constant learning required"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Full Stack Development Course",
+            "url_search_keywords": [
+              "full stack development course",
+              "web development bootcamp"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "udemy.com",
+              "freecodecamp.org"
+            ],
+            "credibility_hint": "platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Software Developer",
+      "match_percent": 75
+    },
+    "timeline_to_entry_months": 6,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments",
+        "Build portfolio projects"
+      ]
+    },
+    "localization_keys": {},
+    "accessibility_recommendations": {},
+    "created_at": "2025-09-12T17:12:52.665Z"
+  },
+  "dashboard_1757699777598": {
+    "user_id": "test123",
+    "timestamp": "2025-09-12T17:56:17.598Z",
+    "dashboard_id": "dashboard_1757699777598",
+    "profile_summary": "Based on your survey responses, we've identified several career paths that align with your interests and skills.",
+    "recommended_careers": [
+      {
+        "career_name": "Software Developer",
+        "match_percent": 75,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "Junior Developer",
+          "Frontend Developer",
+          "Backend Developer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Programming",
+            "gap_level": 30,
+            "how_to_close": "Take online coding courses and build projects"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 300000,
+          "high": 800000
+        },
+        "demand_score": 85,
+        "remote_ratio": 70,
+        "stress_level": 60,
+        "work_life_balance": 70,
+        "pros": [
+          "High demand",
+          "Good salary",
+          "Remote work options"
+        ],
+        "cons": [
+          "Long hours",
+          "Constant learning required"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Full Stack Development Course",
+            "url_search_keywords": [
+              "full stack development course",
+              "web development bootcamp"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "udemy.com",
+              "freecodecamp.org"
+            ],
+            "credibility_hint": "platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Software Developer",
+      "match_percent": 75
+    },
+    "timeline_to_entry_months": 6,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments",
+        "Build portfolio projects"
+      ]
+    },
+    "localization_keys": {},
+    "accessibility_recommendations": {},
+    "created_at": "2025-09-12T17:56:17.600Z"
+  },
+  "dashboard_1757729717013": {
+    "user_id": "debug_1757729713472",
+    "timestamp": "2025-09-13T02:15:17.013Z",
+    "dashboard_id": "dashboard_1757729717013",
+    "profile_summary": "Based on your 4 survey responses, we've identified 1 career paths that align with your interests and skills. Your answers show a good mix of technical and interpersonal interests.",
+    "recommended_careers": [
+      {
+        "career_name": "Software Developer",
+        "match_percent": 80,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "Junior Developer",
+          "Frontend Developer",
+          "Backend Developer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Programming Languages",
+            "gap_level": 25,
+            "how_to_close": "Start with Python or JavaScript, build projects"
+          },
+          {
+            "skill": "Problem Solving",
+            "gap_level": 15,
+            "how_to_close": "Practice coding challenges on LeetCode"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 400000,
+          "high": 1200000
+        },
+        "demand_score": 90,
+        "remote_ratio": 80,
+        "stress_level": 65,
+        "work_life_balance": 75,
+        "pros": [
+          "High demand",
+          "Excellent salary growth",
+          "Remote work options",
+          "Creative problem solving"
+        ],
+        "cons": [
+          "Long hours during deadlines",
+          "Constant learning required",
+          "Sitting for long periods"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Complete Web Development Bootcamp",
+            "url_search_keywords": [
+              "web development bootcamp",
+              "full stack developer course"
+            ],
+            "suggested_domains": [
+              "freecodecamp.org",
+              "coursera.org",
+              "udemy.com"
+            ],
+            "credibility_hint": "platform"
+          },
+          {
+            "type": "job_board",
+            "title": "Tech Job Opportunities",
+            "url_search_keywords": [
+              "software developer jobs",
+              "entry level developer positions"
+            ],
+            "suggested_domains": [
+              "linkedin.com",
+              "indeed.com",
+              "angel.co"
+            ],
+            "credibility_hint": "platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Software Developer",
+      "match_percent": 80
+    },
+    "timeline_to_entry_months": 8,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T02:15:17.017Z"
+  },
+  "dashboard_1757729736113": {
+    "user_id": "flow_test_1757729732942",
+    "timestamp": "2025-09-13T02:15:36.113Z",
+    "dashboard_id": "dashboard_1757729736113",
+    "profile_summary": "Based on your 6 survey responses, we've identified 1 career paths that align with your interests and skills. Your answers show a good mix of technical and interpersonal interests.",
+    "recommended_careers": [
+      {
+        "career_name": "Software Developer",
+        "match_percent": 80,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "Junior Developer",
+          "Frontend Developer",
+          "Backend Developer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Programming Languages",
+            "gap_level": 25,
+            "how_to_close": "Start with Python or JavaScript, build projects"
+          },
+          {
+            "skill": "Problem Solving",
+            "gap_level": 15,
+            "how_to_close": "Practice coding challenges on LeetCode"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 400000,
+          "high": 1200000
+        },
+        "demand_score": 90,
+        "remote_ratio": 80,
+        "stress_level": 65,
+        "work_life_balance": 75,
+        "pros": [
+          "High demand",
+          "Excellent salary growth",
+          "Remote work options",
+          "Creative problem solving"
+        ],
+        "cons": [
+          "Long hours during deadlines",
+          "Constant learning required",
+          "Sitting for long periods"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Complete Web Development Bootcamp",
+            "url_search_keywords": [
+              "web development bootcamp",
+              "full stack developer course"
+            ],
+            "suggested_domains": [
+              "freecodecamp.org",
+              "coursera.org",
+              "udemy.com"
+            ],
+            "credibility_hint": "platform"
+          },
+          {
+            "type": "job_board",
+            "title": "Tech Job Opportunities",
+            "url_search_keywords": [
+              "software developer jobs",
+              "entry level developer positions"
+            ],
+            "suggested_domains": [
+              "linkedin.com",
+              "indeed.com",
+              "angel.co"
+            ],
+            "credibility_hint": "platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Software Developer",
+      "match_percent": 80
+    },
+    "timeline_to_entry_months": 8,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T02:15:36.117Z"
+  },
+  "dashboard_1757729765072": {
+    "user_id": "flow_test_1757729760583",
+    "timestamp": "2025-09-13T02:16:05.072Z",
+    "dashboard_id": "dashboard_1757729765072",
+    "profile_summary": "Based on your 5 survey responses, we've identified 1 career paths that align with your interests and skills. Your answers show a good mix of technical and interpersonal interests.",
+    "recommended_careers": [
+      {
+        "career_name": "Software Developer",
+        "match_percent": 80,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "Junior Developer",
+          "Frontend Developer",
+          "Backend Developer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Programming Languages",
+            "gap_level": 25,
+            "how_to_close": "Start with Python or JavaScript, build projects"
+          },
+          {
+            "skill": "Problem Solving",
+            "gap_level": 15,
+            "how_to_close": "Practice coding challenges on LeetCode"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 400000,
+          "high": 1200000
+        },
+        "demand_score": 90,
+        "remote_ratio": 80,
+        "stress_level": 65,
+        "work_life_balance": 75,
+        "pros": [
+          "High demand",
+          "Excellent salary growth",
+          "Remote work options",
+          "Creative problem solving"
+        ],
+        "cons": [
+          "Long hours during deadlines",
+          "Constant learning required",
+          "Sitting for long periods"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Complete Web Development Bootcamp",
+            "url_search_keywords": [
+              "web development bootcamp",
+              "full stack developer course"
+            ],
+            "suggested_domains": [
+              "freecodecamp.org",
+              "coursera.org",
+              "udemy.com"
+            ],
+            "credibility_hint": "platform"
+          },
+          {
+            "type": "job_board",
+            "title": "Tech Job Opportunities",
+            "url_search_keywords": [
+              "software developer jobs",
+              "entry level developer positions"
+            ],
+            "suggested_domains": [
+              "linkedin.com",
+              "indeed.com",
+              "angel.co"
+            ],
+            "credibility_hint": "platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Software Developer",
+      "match_percent": 80
+    },
+    "timeline_to_entry_months": 8,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T02:16:05.074Z"
+  },
+  "dashboard_1757729806538": {
+    "user_id": "debug_1757729803443",
+    "timestamp": "2025-09-13T02:16:46.538Z",
+    "dashboard_id": "dashboard_1757729806538",
+    "profile_summary": "Based on your 4 survey responses, we've identified 1 career paths that align with your interests and skills. Your answers show a good mix of technical and interpersonal interests.",
+    "recommended_careers": [
+      {
+        "career_name": "Software Developer",
+        "match_percent": 80,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "Junior Developer",
+          "Frontend Developer",
+          "Backend Developer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Programming Languages",
+            "gap_level": 25,
+            "how_to_close": "Start with Python or JavaScript, build projects"
+          },
+          {
+            "skill": "Problem Solving",
+            "gap_level": 15,
+            "how_to_close": "Practice coding challenges on LeetCode"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 400000,
+          "high": 1200000
+        },
+        "demand_score": 90,
+        "remote_ratio": 80,
+        "stress_level": 65,
+        "work_life_balance": 75,
+        "pros": [
+          "High demand",
+          "Excellent salary growth",
+          "Remote work options",
+          "Creative problem solving"
+        ],
+        "cons": [
+          "Long hours during deadlines",
+          "Constant learning required",
+          "Sitting for long periods"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Complete Web Development Bootcamp",
+            "url_search_keywords": [
+              "web development bootcamp",
+              "full stack developer course"
+            ],
+            "suggested_domains": [
+              "freecodecamp.org",
+              "coursera.org",
+              "udemy.com"
+            ],
+            "credibility_hint": "platform"
+          },
+          {
+            "type": "job_board",
+            "title": "Tech Job Opportunities",
+            "url_search_keywords": [
+              "software developer jobs",
+              "entry level developer positions"
+            ],
+            "suggested_domains": [
+              "linkedin.com",
+              "indeed.com",
+              "angel.co"
+            ],
+            "credibility_hint": "platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Software Developer",
+      "match_percent": 80
+    },
+    "timeline_to_entry_months": 8,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T02:16:46.540Z"
+  },
+  "dashboard_1757730361972": {
+    "user_id": "user_1757725222167",
+    "timestamp": "2025-09-13T02:26:01.972Z",
+    "dashboard_id": "dashboard_1757730361972",
+    "profile_summary": "Based on your 7 survey responses, we've identified 1 career paths that align with your interests and skills. Your answers show a good mix of technical and interpersonal interests.",
+    "recommended_careers": [
+      {
+        "career_name": "Business Analyst",
+        "match_percent": 65,
+        "trend": "stable",
+        "expected_entry_roles": [
+          "Junior Business Analyst",
+          "Data Analyst",
+          "Operations Analyst"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Data Analysis",
+            "gap_level": 30,
+            "how_to_close": "Learn Excel, SQL, and basic statistics"
+          },
+          {
+            "skill": "Communication",
+            "gap_level": 20,
+            "how_to_close": "Practice presenting and writing reports"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 300000,
+          "high": 700000
+        },
+        "demand_score": 75,
+        "remote_ratio": 50,
+        "stress_level": 60,
+        "work_life_balance": 70,
+        "pros": [
+          "Good salary",
+          "Stable career",
+          "Varied work",
+          "Transferable skills"
+        ],
+        "cons": [
+          "Can be repetitive",
+          "Requires attention to detail",
+          "Client-facing pressure"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Business Analysis Fundamentals",
+            "url_search_keywords": [
+              "business analysis course",
+              "data analysis training"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "udemy.com",
+              "linkedin.com"
+            ],
+            "credibility_hint": "platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Business Analyst",
+      "match_percent": 65
+    },
+    "timeline_to_entry_months": 8,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T02:26:01.975Z"
+  },
+  "dashboard_1757730413383": {
+    "user_id": "user_1757725222167",
+    "timestamp": "2025-09-13T02:26:53.383Z",
+    "dashboard_id": "dashboard_1757730413383",
+    "profile_summary": "Based on your 5 survey responses, we've identified 1 career paths that align with your interests and skills. Your answers show a good mix of technical and interpersonal interests.",
+    "recommended_careers": [
+      {
+        "career_name": "Project Manager",
+        "match_percent": 70,
+        "trend": "stable",
+        "expected_entry_roles": [
+          "Project Coordinator",
+          "Assistant Project Manager",
+          "Scrum Master"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Project Management Tools",
+            "gap_level": 35,
+            "how_to_close": "Learn Jira, Asana, and Microsoft Project"
+          },
+          {
+            "skill": "Leadership",
+            "gap_level": 20,
+            "how_to_close": "Take leadership courses and practice team management"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 450000,
+          "high": 1000000
+        },
+        "demand_score": 80,
+        "remote_ratio": 60,
+        "stress_level": 70,
+        "work_life_balance": 65,
+        "pros": [
+          "People interaction",
+          "Leadership opportunities",
+          "Good salary",
+          "Transferable skills"
+        ],
+        "cons": [
+          "High responsibility",
+          "Stressful deadlines",
+          "Managing difficult stakeholders"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Project Management Professional (PMP) Certification",
+            "url_search_keywords": [
+              "PMP certification course",
+              "project management training"
+            ],
+            "suggested_domains": [
+              "pmi.org",
+              "coursera.org",
+              "udemy.com"
+            ],
+            "credibility_hint": "certification"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Project Manager",
+      "match_percent": 70
+    },
+    "timeline_to_entry_months": 8,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T02:26:53.386Z"
+  },
+  "dashboard_1757730488934": {
+    "user_id": "user_1757725222167",
+    "timestamp": "2025-09-13T02:28:08.934Z",
+    "dashboard_id": "dashboard_1757730488934",
+    "profile_summary": "Based on your 5 survey responses, we've identified 1 career paths that align with your interests and skills. Your answers show a good mix of technical and interpersonal interests.",
+    "recommended_careers": [
+      {
+        "career_name": "User Experience Designer",
+        "match_percent": 75,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "UX Designer",
+          "UI Designer",
+          "Product Designer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Design Tools",
+            "gap_level": 40,
+            "how_to_close": "Learn Figma, Adobe XD, and Sketch"
+          },
+          {
+            "skill": "User Research",
+            "gap_level": 30,
+            "how_to_close": "Take UX research courses and practice user interviews"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 350000,
+          "high": 900000
+        },
+        "demand_score": 85,
+        "remote_ratio": 70,
+        "stress_level": 55,
+        "work_life_balance": 80,
+        "pros": [
+          "Creative work",
+          "Helping users",
+          "Good work-life balance",
+          "Growing field"
+        ],
+        "cons": [
+          "Subjective feedback",
+          "Client revisions",
+          "Need to stay updated with trends"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "UX Design Fundamentals",
+            "url_search_keywords": [
+              "UX design course",
+              "user experience design bootcamp"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "udemy.com",
+              "interaction-design.org"
+            ],
+            "credibility_hint": "platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "User Experience Designer",
+      "match_percent": 75
+    },
+    "timeline_to_entry_months": 8,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T02:28:08.938Z"
+  },
+  "dashboard_1757730604278": {
+    "user_id": "user_1757725222167",
+    "timestamp": "2025-09-13T02:30:04.278Z",
+    "dashboard_id": "dashboard_1757730604278",
+    "profile_summary": "Based on your 5 survey responses, we've identified 1 career paths that align with your interests and skills. Your answers show a good mix of technical and interpersonal interests.",
+    "recommended_careers": [
+      {
+        "career_name": "Business Analyst",
+        "match_percent": 65,
+        "trend": "stable",
+        "expected_entry_roles": [
+          "Junior Business Analyst",
+          "Data Analyst",
+          "Operations Analyst"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Data Analysis",
+            "gap_level": 30,
+            "how_to_close": "Learn Excel, SQL, and basic statistics"
+          },
+          {
+            "skill": "Communication",
+            "gap_level": 20,
+            "how_to_close": "Practice presenting and writing reports"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 300000,
+          "high": 700000
+        },
+        "demand_score": 75,
+        "remote_ratio": 50,
+        "stress_level": 60,
+        "work_life_balance": 70,
+        "pros": [
+          "Good salary",
+          "Stable career",
+          "Varied work",
+          "Transferable skills"
+        ],
+        "cons": [
+          "Can be repetitive",
+          "Requires attention to detail",
+          "Client-facing pressure"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Business Analysis Fundamentals",
+            "url_search_keywords": [
+              "business analysis course",
+              "data analysis training"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "udemy.com",
+              "linkedin.com"
+            ],
+            "credibility_hint": "platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Business Analyst",
+      "match_percent": 65
+    },
+    "timeline_to_entry_months": 8,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T02:30:04.281Z"
+  },
+  "dashboard_1757747528446": {
+    "user_id": "user_1757669342108",
+    "timestamp": "2025-09-13T07:12:08.446Z",
+    "dashboard_id": "dashboard_1757747528446",
+    "profile_summary": "Based on your 5 survey responses, we've identified 1 career paths that align with your interests and skills. Your answers show a good mix of technical and interpersonal interests.",
+    "recommended_careers": [
+      {
+        "career_name": "Business Analyst",
+        "match_percent": 65,
+        "trend": "stable",
+        "expected_entry_roles": [
+          "Junior Business Analyst",
+          "Data Analyst",
+          "Operations Analyst"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Data Analysis",
+            "gap_level": 30,
+            "how_to_close": "Learn Excel, SQL, and basic statistics"
+          },
+          {
+            "skill": "Communication",
+            "gap_level": 20,
+            "how_to_close": "Practice presenting and writing reports"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 300000,
+          "high": 700000
+        },
+        "demand_score": 75,
+        "remote_ratio": 50,
+        "stress_level": 60,
+        "work_life_balance": 70,
+        "pros": [
+          "Good salary",
+          "Stable career",
+          "Varied work",
+          "Transferable skills"
+        ],
+        "cons": [
+          "Can be repetitive",
+          "Requires attention to detail",
+          "Client-facing pressure"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Business Analysis Fundamentals",
+            "url_search_keywords": [
+              "business analysis course",
+              "data analysis training"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "udemy.com",
+              "linkedin.com"
+            ],
+            "credibility_hint": "platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Business Analyst",
+      "match_percent": 65
+    },
+    "timeline_to_entry_months": 8,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T07:12:08.449Z"
+  },
+  "dashboard_1757762886360": {
+    "user_id": "user_1757669342108",
+    "timestamp": "2025-09-13T11:28:06.360Z",
+    "dashboard_id": "dashboard_1757762886360",
+    "profile_summary": "Based on your 5 survey responses, we've identified 1 career paths that align with your interests and skills. Your answers show a good mix of technical and interpersonal interests.",
+    "recommended_careers": [
+      {
+        "career_name": "Business Analyst",
+        "match_percent": 65,
+        "trend": "stable",
+        "expected_entry_roles": [
+          "Junior Business Analyst",
+          "Data Analyst",
+          "Operations Analyst"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Data Analysis",
+            "gap_level": 30,
+            "how_to_close": "Learn Excel, SQL, and basic statistics"
+          },
+          {
+            "skill": "Communication",
+            "gap_level": 20,
+            "how_to_close": "Practice presenting and writing reports"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 300000,
+          "high": 700000
+        },
+        "demand_score": 75,
+        "remote_ratio": 50,
+        "stress_level": 60,
+        "work_life_balance": 70,
+        "pros": [
+          "Good salary",
+          "Stable career",
+          "Varied work",
+          "Transferable skills"
+        ],
+        "cons": [
+          "Can be repetitive",
+          "Requires attention to detail",
+          "Client-facing pressure"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Business Analysis Fundamentals",
+            "url_search_keywords": [
+              "business analysis course",
+              "data analysis training"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "udemy.com",
+              "linkedin.com"
+            ],
+            "credibility_hint": "platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Business Analyst",
+      "match_percent": 65
+    },
+    "timeline_to_entry_months": 8,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T11:28:06.364Z"
+  },
+  "dashboard_1757763349147": {
+    "user_id": "slider_test_1757763345130",
+    "timestamp": "2025-09-13T11:35:49.147Z",
+    "dashboard_id": "dashboard_1757763349147",
+    "profile_summary": "Based on your 5 survey responses, we've identified 1 career paths that align with your interests and skills. Your answers show a good mix of technical and interpersonal interests.",
+    "recommended_careers": [
+      {
+        "career_name": "Software Developer",
+        "match_percent": 80,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "Junior Developer",
+          "Frontend Developer",
+          "Backend Developer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Programming Languages",
+            "gap_level": 25,
+            "how_to_close": "Start with Python or JavaScript, build projects"
+          },
+          {
+            "skill": "Problem Solving",
+            "gap_level": 15,
+            "how_to_close": "Practice coding challenges on LeetCode"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 400000,
+          "high": 1200000
+        },
+        "demand_score": 90,
+        "remote_ratio": 80,
+        "stress_level": 65,
+        "work_life_balance": 75,
+        "pros": [
+          "High demand",
+          "Excellent salary growth",
+          "Remote work options",
+          "Creative problem solving"
+        ],
+        "cons": [
+          "Long hours during deadlines",
+          "Constant learning required",
+          "Sitting for long periods"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Complete Web Development Bootcamp",
+            "url_search_keywords": [
+              "web development bootcamp",
+              "full stack developer course"
+            ],
+            "suggested_domains": [
+              "freecodecamp.org",
+              "coursera.org",
+              "udemy.com"
+            ],
+            "credibility_hint": "platform"
+          },
+          {
+            "type": "job_board",
+            "title": "Tech Job Opportunities",
+            "url_search_keywords": [
+              "software developer jobs",
+              "entry level developer positions"
+            ],
+            "suggested_domains": [
+              "linkedin.com",
+              "indeed.com",
+              "angel.co"
+            ],
+            "credibility_hint": "platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Software Developer",
+      "match_percent": 80
+    },
+    "timeline_to_entry_months": 8,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T11:35:49.149Z"
+  },
+  "dashboard_1757771681966": {
+    "user_id": "user_1757669342108",
+    "timestamp": "2025-09-13T13:54:41.966Z",
+    "dashboard_id": "dashboard_1757771681966",
+    "profile_summary": "Based on your 5 survey responses, we've identified 1 career paths that align with your interests and skills. Your answers show a good mix of technical and interpersonal interests.",
+    "recommended_careers": [
+      {
+        "career_name": "Business Analyst",
+        "match_percent": 65,
+        "trend": "stable",
+        "expected_entry_roles": [
+          "Junior Business Analyst",
+          "Data Analyst",
+          "Operations Analyst"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Data Analysis",
+            "gap_level": 30,
+            "how_to_close": "Learn Excel, SQL, and basic statistics"
+          },
+          {
+            "skill": "Communication",
+            "gap_level": 20,
+            "how_to_close": "Practice presenting and writing reports"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 300000,
+          "high": 700000
+        },
+        "demand_score": 75,
+        "remote_ratio": 50,
+        "stress_level": 60,
+        "work_life_balance": 70,
+        "pros": [
+          "Good salary",
+          "Stable career",
+          "Varied work",
+          "Transferable skills"
+        ],
+        "cons": [
+          "Can be repetitive",
+          "Requires attention to detail",
+          "Client-facing pressure"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Business Analysis Fundamentals",
+            "url_search_keywords": [
+              "business analysis course",
+              "data analysis training"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "udemy.com",
+              "linkedin.com"
+            ],
+            "credibility_hint": "platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Business Analyst",
+      "match_percent": 65
+    },
+    "timeline_to_entry_months": 8,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T13:54:41.968Z"
+  },
+  "dashboard_1757773368046": {
+    "user_id": "test_reliable_flow",
+    "timestamp": "2025-09-13T14:22:48.046Z",
+    "dashboard_id": "dashboard_1757773368046",
+    "profile_summary": "Based on your 3 survey responses, we've identified 2 career paths that align with your interests and skills. Your technical interests and problem-solving abilities position you well for software development and technology careers.",
+    "recommended_careers": [
+      {
+        "career_name": "Software Engineer",
+        "match_percent": 80,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "Junior Developer",
+          "Frontend Developer",
+          "Backend Developer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Programming Languages",
+            "gap_level": 25,
+            "how_to_close": "Start with Python or JavaScript, build projects"
+          },
+          {
+            "skill": "Problem Solving",
+            "gap_level": 15,
+            "how_to_close": "Practice coding challenges on LeetCode"
+          },
+          {
+            "skill": "System Design",
+            "gap_level": 35,
+            "how_to_close": "Study system design patterns and practice with real-world scenarios"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 500000,
+          "high": 1400000
+        },
+        "demand_score": 90,
+        "remote_ratio": 80,
+        "stress_level": 65,
+        "work_life_balance": 75,
+        "pros": [
+          "High demand",
+          "Excellent salary growth",
+          "Remote work options",
+          "Creative problem solving"
+        ],
+        "cons": [
+          "Long hours during deadlines",
+          "Constant learning required",
+          "Sitting for long periods"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Complete Web Development Bootcamp",
+            "url_search_keywords": [
+              "web development bootcamp",
+              "full stack developer course"
+            ],
+            "suggested_domains": [
+              "freecodecamp.org",
+              "coursera.org",
+              "udemy.com"
+            ],
+            "credibility_hint": "Platform"
+          }
+        ]
+      },
+      {
+        "career_name": "UX/UI Designer",
+        "match_percent": 85,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "UX Designer",
+          "UI Designer",
+          "Product Designer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Design Tools",
+            "gap_level": 30,
+            "how_to_close": "Learn Figma, Adobe XD, and Sketch through online tutorials"
+          },
+          {
+            "skill": "User Research",
+            "gap_level": 25,
+            "how_to_close": "Take UX research courses and practice user interviews"
+          },
+          {
+            "skill": "Prototyping",
+            "gap_level": 20,
+            "how_to_close": "Practice with Figma prototypes and user testing"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 400000,
+          "high": 1000000
+        },
+        "demand_score": 90,
+        "remote_ratio": 75,
+        "stress_level": 50,
+        "work_life_balance": 85,
+        "pros": [
+          "Creative work",
+          "Helping users",
+          "Good work-life balance",
+          "Growing field",
+          "Tech integration"
+        ],
+        "cons": [
+          "Subjective feedback",
+          "Client revisions",
+          "Need to stay updated with trends"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "UX Design Fundamentals",
+            "url_search_keywords": [
+              "UX design course",
+              "user experience design bootcamp"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "udemy.com",
+              "interaction-design.org"
+            ],
+            "credibility_hint": "Platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Software Engineer",
+      "match_percent": 80
+    },
+    "timeline_to_entry_months": 12,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T14:22:48.048Z"
+  },
+  "dashboard_1757773432681": {
+    "user_id": "test_complete_flow_user",
+    "timestamp": "2025-09-13T14:23:52.681Z",
+    "dashboard_id": "dashboard_1757773432681",
+    "profile_summary": "Based on your 3 survey responses, we've identified 2 career paths that align with your interests and skills. Your technical interests and problem-solving abilities position you well for software development and technology careers.",
+    "recommended_careers": [
+      {
+        "career_name": "Software Engineer",
+        "match_percent": 80,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "Junior Developer",
+          "Frontend Developer",
+          "Backend Developer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Programming Languages",
+            "gap_level": 25,
+            "how_to_close": "Start with Python or JavaScript, build projects"
+          },
+          {
+            "skill": "Problem Solving",
+            "gap_level": 15,
+            "how_to_close": "Practice coding challenges on LeetCode"
+          },
+          {
+            "skill": "System Design",
+            "gap_level": 35,
+            "how_to_close": "Study system design patterns and practice with real-world scenarios"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 500000,
+          "high": 1400000
+        },
+        "demand_score": 90,
+        "remote_ratio": 80,
+        "stress_level": 65,
+        "work_life_balance": 75,
+        "pros": [
+          "High demand",
+          "Excellent salary growth",
+          "Remote work options",
+          "Creative problem solving"
+        ],
+        "cons": [
+          "Long hours during deadlines",
+          "Constant learning required",
+          "Sitting for long periods"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Complete Web Development Bootcamp",
+            "url_search_keywords": [
+              "web development bootcamp",
+              "full stack developer course"
+            ],
+            "suggested_domains": [
+              "freecodecamp.org",
+              "coursera.org",
+              "udemy.com"
+            ],
+            "credibility_hint": "Platform"
+          }
+        ]
+      },
+      {
+        "career_name": "UX/UI Designer",
+        "match_percent": 85,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "UX Designer",
+          "UI Designer",
+          "Product Designer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Design Tools",
+            "gap_level": 30,
+            "how_to_close": "Learn Figma, Adobe XD, and Sketch through online tutorials"
+          },
+          {
+            "skill": "User Research",
+            "gap_level": 25,
+            "how_to_close": "Take UX research courses and practice user interviews"
+          },
+          {
+            "skill": "Prototyping",
+            "gap_level": 20,
+            "how_to_close": "Practice with Figma prototypes and user testing"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 400000,
+          "high": 1000000
+        },
+        "demand_score": 90,
+        "remote_ratio": 75,
+        "stress_level": 50,
+        "work_life_balance": 85,
+        "pros": [
+          "Creative work",
+          "Helping users",
+          "Good work-life balance",
+          "Growing field",
+          "Tech integration"
+        ],
+        "cons": [
+          "Subjective feedback",
+          "Client revisions",
+          "Need to stay updated with trends"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "UX Design Fundamentals",
+            "url_search_keywords": [
+              "UX design course",
+              "user experience design bootcamp"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "udemy.com",
+              "interaction-design.org"
+            ],
+            "credibility_hint": "Platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Software Engineer",
+      "match_percent": 80
+    },
+    "timeline_to_entry_months": 12,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T14:23:52.683Z"
+  },
+  "dashboard_1757773453706": {
+    "user_id": "test_complete_flow_user",
+    "timestamp": "2025-09-13T14:24:13.706Z",
+    "dashboard_id": "dashboard_1757773453706",
+    "profile_summary": "Based on your 3 survey responses, we've identified 2 career paths that align with your interests and skills. Your technical interests and problem-solving abilities position you well for software development and technology careers.",
+    "recommended_careers": [
+      {
+        "career_name": "Software Engineer",
+        "match_percent": 80,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "Junior Developer",
+          "Frontend Developer",
+          "Backend Developer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Programming Languages",
+            "gap_level": 25,
+            "how_to_close": "Start with Python or JavaScript, build projects"
+          },
+          {
+            "skill": "Problem Solving",
+            "gap_level": 15,
+            "how_to_close": "Practice coding challenges on LeetCode"
+          },
+          {
+            "skill": "System Design",
+            "gap_level": 35,
+            "how_to_close": "Study system design patterns and practice with real-world scenarios"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 500000,
+          "high": 1400000
+        },
+        "demand_score": 90,
+        "remote_ratio": 80,
+        "stress_level": 65,
+        "work_life_balance": 75,
+        "pros": [
+          "High demand",
+          "Excellent salary growth",
+          "Remote work options",
+          "Creative problem solving"
+        ],
+        "cons": [
+          "Long hours during deadlines",
+          "Constant learning required",
+          "Sitting for long periods"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Complete Web Development Bootcamp",
+            "url_search_keywords": [
+              "web development bootcamp",
+              "full stack developer course"
+            ],
+            "suggested_domains": [
+              "freecodecamp.org",
+              "coursera.org",
+              "udemy.com"
+            ],
+            "credibility_hint": "Platform"
+          }
+        ]
+      },
+      {
+        "career_name": "UX/UI Designer",
+        "match_percent": 85,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "UX Designer",
+          "UI Designer",
+          "Product Designer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Design Tools",
+            "gap_level": 30,
+            "how_to_close": "Learn Figma, Adobe XD, and Sketch through online tutorials"
+          },
+          {
+            "skill": "User Research",
+            "gap_level": 25,
+            "how_to_close": "Take UX research courses and practice user interviews"
+          },
+          {
+            "skill": "Prototyping",
+            "gap_level": 20,
+            "how_to_close": "Practice with Figma prototypes and user testing"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 400000,
+          "high": 1000000
+        },
+        "demand_score": 90,
+        "remote_ratio": 75,
+        "stress_level": 50,
+        "work_life_balance": 85,
+        "pros": [
+          "Creative work",
+          "Helping users",
+          "Good work-life balance",
+          "Growing field",
+          "Tech integration"
+        ],
+        "cons": [
+          "Subjective feedback",
+          "Client revisions",
+          "Need to stay updated with trends"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "UX Design Fundamentals",
+            "url_search_keywords": [
+              "UX design course",
+              "user experience design bootcamp"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "udemy.com",
+              "interaction-design.org"
+            ],
+            "credibility_hint": "Platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Software Engineer",
+      "match_percent": 80
+    },
+    "timeline_to_entry_months": 12,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T14:24:13.711Z"
+  },
+  "dashboard_1757773809759": {
+    "user_id": "frontend_test_user",
+    "timestamp": "2025-09-13T14:30:09.759Z",
+    "dashboard_id": "dashboard_1757773809759",
+    "profile_summary": "Based on your 3 survey responses, we've identified 2 career paths that align with your interests and skills. Your technical interests and problem-solving abilities position you well for software development and technology careers.",
+    "recommended_careers": [
+      {
+        "career_name": "Software Engineer",
+        "match_percent": 80,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "Junior Developer",
+          "Frontend Developer",
+          "Backend Developer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Programming Languages",
+            "gap_level": 25,
+            "how_to_close": "Start with Python or JavaScript, build projects"
+          },
+          {
+            "skill": "Problem Solving",
+            "gap_level": 15,
+            "how_to_close": "Practice coding challenges on LeetCode"
+          },
+          {
+            "skill": "System Design",
+            "gap_level": 35,
+            "how_to_close": "Study system design patterns and practice with real-world scenarios"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 500000,
+          "high": 1400000
+        },
+        "demand_score": 90,
+        "remote_ratio": 80,
+        "stress_level": 65,
+        "work_life_balance": 75,
+        "pros": [
+          "High demand",
+          "Excellent salary growth",
+          "Remote work options",
+          "Creative problem solving"
+        ],
+        "cons": [
+          "Long hours during deadlines",
+          "Constant learning required",
+          "Sitting for long periods"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Complete Web Development Bootcamp",
+            "url_search_keywords": [
+              "web development bootcamp",
+              "full stack developer course"
+            ],
+            "suggested_domains": [
+              "freecodecamp.org",
+              "coursera.org",
+              "udemy.com"
+            ],
+            "credibility_hint": "Platform"
+          }
+        ]
+      },
+      {
+        "career_name": "UX/UI Designer",
+        "match_percent": 85,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "UX Designer",
+          "UI Designer",
+          "Product Designer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Design Tools",
+            "gap_level": 30,
+            "how_to_close": "Learn Figma, Adobe XD, and Sketch through online tutorials"
+          },
+          {
+            "skill": "User Research",
+            "gap_level": 25,
+            "how_to_close": "Take UX research courses and practice user interviews"
+          },
+          {
+            "skill": "Prototyping",
+            "gap_level": 20,
+            "how_to_close": "Practice with Figma prototypes and user testing"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 400000,
+          "high": 1000000
+        },
+        "demand_score": 90,
+        "remote_ratio": 75,
+        "stress_level": 50,
+        "work_life_balance": 85,
+        "pros": [
+          "Creative work",
+          "Helping users",
+          "Good work-life balance",
+          "Growing field",
+          "Tech integration"
+        ],
+        "cons": [
+          "Subjective feedback",
+          "Client revisions",
+          "Need to stay updated with trends"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "UX Design Fundamentals",
+            "url_search_keywords": [
+              "UX design course",
+              "user experience design bootcamp"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "udemy.com",
+              "interaction-design.org"
+            ],
+            "credibility_hint": "Platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Software Engineer",
+      "match_percent": 80
+    },
+    "timeline_to_entry_months": 12,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T14:30:09.767Z"
+  },
+  "dashboard_1757775862882": {
+    "user_id": "debug_test_user",
+    "timestamp": "2025-09-13T15:04:22.882Z",
+    "dashboard_id": "dashboard_1757775862882",
+    "profile_summary": "Based on your 2 survey responses, we've identified 2 career paths that align with your interests and skills. Your technical interests and problem-solving abilities position you well for software development and technology careers.",
+    "recommended_careers": [
+      {
+        "career_name": "Software Engineer",
+        "match_percent": 80,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "Junior Developer",
+          "Frontend Developer",
+          "Backend Developer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Programming Languages",
+            "gap_level": 25,
+            "how_to_close": "Start with Python or JavaScript, build projects"
+          },
+          {
+            "skill": "Problem Solving",
+            "gap_level": 15,
+            "how_to_close": "Practice coding challenges on LeetCode"
+          },
+          {
+            "skill": "System Design",
+            "gap_level": 35,
+            "how_to_close": "Study system design patterns and practice with real-world scenarios"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 500000,
+          "high": 1400000
+        },
+        "demand_score": 90,
+        "remote_ratio": 80,
+        "stress_level": 65,
+        "work_life_balance": 75,
+        "pros": [
+          "High demand",
+          "Excellent salary growth",
+          "Remote work options",
+          "Creative problem solving"
+        ],
+        "cons": [
+          "Long hours during deadlines",
+          "Constant learning required",
+          "Sitting for long periods"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Complete Web Development Bootcamp",
+            "url_search_keywords": [
+              "web development bootcamp",
+              "full stack developer course"
+            ],
+            "suggested_domains": [
+              "freecodecamp.org",
+              "coursera.org",
+              "udemy.com"
+            ],
+            "credibility_hint": "Platform"
+          }
+        ]
+      },
+      {
+        "career_name": "UX/UI Designer",
+        "match_percent": 85,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "UX Designer",
+          "UI Designer",
+          "Product Designer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Design Tools",
+            "gap_level": 30,
+            "how_to_close": "Learn Figma, Adobe XD, and Sketch through online tutorials"
+          },
+          {
+            "skill": "User Research",
+            "gap_level": 25,
+            "how_to_close": "Take UX research courses and practice user interviews"
+          },
+          {
+            "skill": "Prototyping",
+            "gap_level": 20,
+            "how_to_close": "Practice with Figma prototypes and user testing"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 400000,
+          "high": 1000000
+        },
+        "demand_score": 90,
+        "remote_ratio": 75,
+        "stress_level": 50,
+        "work_life_balance": 85,
+        "pros": [
+          "Creative work",
+          "Helping users",
+          "Good work-life balance",
+          "Growing field",
+          "Tech integration"
+        ],
+        "cons": [
+          "Subjective feedback",
+          "Client revisions",
+          "Need to stay updated with trends"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "UX Design Fundamentals",
+            "url_search_keywords": [
+              "UX design course",
+              "user experience design bootcamp"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "udemy.com",
+              "interaction-design.org"
+            ],
+            "credibility_hint": "Platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Software Engineer",
+      "match_percent": 80
+    },
+    "timeline_to_entry_months": 12,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T15:04:22.888Z"
+  },
+  "dashboard_1757776006378": {
+    "user_id": "user_1757669342108",
+    "timestamp": "2025-09-13T15:06:46.378Z",
+    "dashboard_id": "dashboard_1757776006378",
+    "profile_summary": "Based on your 5 survey responses, we've identified 1 career path that align with your interests and skills. Your combination of technical skills and analytical thinking makes you well-suited for data-driven technology roles.",
+    "recommended_careers": [
+      {
+        "career_name": "Data Scientist",
+        "match_percent": 85,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "Junior Data Analyst",
+          "Data Science Intern",
+          "Business Analyst"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Python Programming",
+            "gap_level": 30,
+            "how_to_close": "Take Python courses and work on data analysis projects"
+          },
+          {
+            "skill": "Machine Learning",
+            "gap_level": 40,
+            "how_to_close": "Study ML algorithms and practice with Kaggle datasets"
+          },
+          {
+            "skill": "Statistics",
+            "gap_level": 25,
+            "how_to_close": "Take statistics courses and practice with real data"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 600000,
+          "high": 1500000
+        },
+        "demand_score": 95,
+        "remote_ratio": 75,
+        "stress_level": 60,
+        "work_life_balance": 70,
+        "pros": [
+          "High salary potential",
+          "Growing field",
+          "Diverse applications",
+          "Remote friendly"
+        ],
+        "cons": [
+          "Requires strong math skills",
+          "Competitive",
+          "Need to stay updated with new techniques"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Data Science Specialization",
+            "url_search_keywords": [
+              "data science course",
+              "machine learning bootcamp"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "edx.org",
+              "udacity.com"
+            ],
+            "credibility_hint": "University level"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Data Scientist",
+      "match_percent": 85
+    },
+    "timeline_to_entry_months": 12,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T15:06:46.449Z"
+  },
+  "dashboard_1757778407618": {
+    "user_id": "user_1757669342108",
+    "timestamp": "2025-09-13T15:46:47.618Z",
+    "dashboard_id": "dashboard_1757778407618",
+    "profile_summary": "Based on your 9 survey responses, we've identified 2 career paths that align with your interests and skills. Your combination of technical skills and analytical thinking makes you well-suited for data-driven technology roles.",
+    "recommended_careers": [
+      {
+        "career_name": "Data Scientist",
+        "match_percent": 85,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "Junior Data Analyst",
+          "Data Science Intern",
+          "Business Analyst"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Python Programming",
+            "gap_level": 30,
+            "how_to_close": "Take Python courses and work on data analysis projects"
+          },
+          {
+            "skill": "Machine Learning",
+            "gap_level": 40,
+            "how_to_close": "Study ML algorithms and practice with Kaggle datasets"
+          },
+          {
+            "skill": "Statistics",
+            "gap_level": 25,
+            "how_to_close": "Take statistics courses and practice with real data"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 600000,
+          "high": 1500000
+        },
+        "demand_score": 95,
+        "remote_ratio": 75,
+        "stress_level": 60,
+        "work_life_balance": 70,
+        "pros": [
+          "High salary potential",
+          "Growing field",
+          "Diverse applications",
+          "Remote friendly"
+        ],
+        "cons": [
+          "Requires strong math skills",
+          "Competitive",
+          "Need to stay updated with new techniques"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Data Science Specialization",
+            "url_search_keywords": [
+              "data science course",
+              "machine learning bootcamp"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "edx.org",
+              "udacity.com"
+            ],
+            "credibility_hint": "University level"
+          }
+        ]
+      },
+      {
+        "career_name": "UX/UI Designer",
+        "match_percent": 85,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "UX Designer",
+          "UI Designer",
+          "Product Designer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Design Tools",
+            "gap_level": 30,
+            "how_to_close": "Learn Figma, Adobe XD, and Sketch through online tutorials"
+          },
+          {
+            "skill": "User Research",
+            "gap_level": 25,
+            "how_to_close": "Take UX research courses and practice user interviews"
+          },
+          {
+            "skill": "Prototyping",
+            "gap_level": 20,
+            "how_to_close": "Practice with Figma prototypes and user testing"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 400000,
+          "high": 1000000
+        },
+        "demand_score": 90,
+        "remote_ratio": 75,
+        "stress_level": 50,
+        "work_life_balance": 85,
+        "pros": [
+          "Creative work",
+          "Helping users",
+          "Good work-life balance",
+          "Growing field",
+          "Tech integration"
+        ],
+        "cons": [
+          "Subjective feedback",
+          "Client revisions",
+          "Need to stay updated with trends"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "UX Design Fundamentals",
+            "url_search_keywords": [
+              "UX design course",
+              "user experience design bootcamp"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "udemy.com",
+              "interaction-design.org"
+            ],
+            "credibility_hint": "Platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Data Scientist",
+      "match_percent": 85
+    },
+    "timeline_to_entry_months": 12,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T15:46:47.623Z"
+  },
+  "dashboard_1757778457226": {
+    "user_id": "user_1757669342108",
+    "timestamp": "2025-09-13T15:47:37.226Z",
+    "dashboard_id": "dashboard_1757778457226",
+    "profile_summary": "Based on your 5 survey responses, we've identified 2 career paths that align with your interests and skills. Your technical interests and problem-solving abilities position you well for software development and technology careers.",
+    "recommended_careers": [
+      {
+        "career_name": "Software Engineer",
+        "match_percent": 80,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "Junior Developer",
+          "Frontend Developer",
+          "Backend Developer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Programming Languages",
+            "gap_level": 25,
+            "how_to_close": "Start with Python or JavaScript, build projects"
+          },
+          {
+            "skill": "Problem Solving",
+            "gap_level": 15,
+            "how_to_close": "Practice coding challenges on LeetCode"
+          },
+          {
+            "skill": "System Design",
+            "gap_level": 35,
+            "how_to_close": "Study system design patterns and practice with real-world scenarios"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 500000,
+          "high": 1400000
+        },
+        "demand_score": 90,
+        "remote_ratio": 80,
+        "stress_level": 65,
+        "work_life_balance": 75,
+        "pros": [
+          "High demand",
+          "Excellent salary growth",
+          "Remote work options",
+          "Creative problem solving"
+        ],
+        "cons": [
+          "Long hours during deadlines",
+          "Constant learning required",
+          "Sitting for long periods"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Complete Web Development Bootcamp",
+            "url_search_keywords": [
+              "web development bootcamp",
+              "full stack developer course"
+            ],
+            "suggested_domains": [
+              "freecodecamp.org",
+              "coursera.org",
+              "udemy.com"
+            ],
+            "credibility_hint": "Platform"
+          }
+        ]
+      },
+      {
+        "career_name": "UX/UI Designer",
+        "match_percent": 85,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "UX Designer",
+          "UI Designer",
+          "Product Designer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Design Tools",
+            "gap_level": 30,
+            "how_to_close": "Learn Figma, Adobe XD, and Sketch through online tutorials"
+          },
+          {
+            "skill": "User Research",
+            "gap_level": 25,
+            "how_to_close": "Take UX research courses and practice user interviews"
+          },
+          {
+            "skill": "Prototyping",
+            "gap_level": 20,
+            "how_to_close": "Practice with Figma prototypes and user testing"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 400000,
+          "high": 1000000
+        },
+        "demand_score": 90,
+        "remote_ratio": 75,
+        "stress_level": 50,
+        "work_life_balance": 85,
+        "pros": [
+          "Creative work",
+          "Helping users",
+          "Good work-life balance",
+          "Growing field",
+          "Tech integration"
+        ],
+        "cons": [
+          "Subjective feedback",
+          "Client revisions",
+          "Need to stay updated with trends"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "UX Design Fundamentals",
+            "url_search_keywords": [
+              "UX design course",
+              "user experience design bootcamp"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "udemy.com",
+              "interaction-design.org"
+            ],
+            "credibility_hint": "Platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Software Engineer",
+      "match_percent": 80
+    },
+    "timeline_to_entry_months": 12,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T15:47:37.229Z"
+  },
+  "dashboard_1757778654594": {
+    "user_id": "user_1757669342108",
+    "timestamp": "2025-09-13T15:50:54.594Z",
+    "dashboard_id": "dashboard_1757778654594",
+    "profile_summary": "Based on your 10 survey responses, we've identified 2 career paths that align with your interests and skills. Your technical interests and problem-solving abilities position you well for software development and technology careers.",
+    "recommended_careers": [
+      {
+        "career_name": "Software Engineer",
+        "match_percent": 80,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "Junior Developer",
+          "Frontend Developer",
+          "Backend Developer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Programming Languages",
+            "gap_level": 25,
+            "how_to_close": "Start with Python or JavaScript, build projects"
+          },
+          {
+            "skill": "Problem Solving",
+            "gap_level": 15,
+            "how_to_close": "Practice coding challenges on LeetCode"
+          },
+          {
+            "skill": "System Design",
+            "gap_level": 35,
+            "how_to_close": "Study system design patterns and practice with real-world scenarios"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 500000,
+          "high": 1400000
+        },
+        "demand_score": 90,
+        "remote_ratio": 80,
+        "stress_level": 65,
+        "work_life_balance": 75,
+        "pros": [
+          "High demand",
+          "Excellent salary growth",
+          "Remote work options",
+          "Creative problem solving"
+        ],
+        "cons": [
+          "Long hours during deadlines",
+          "Constant learning required",
+          "Sitting for long periods"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Complete Web Development Bootcamp",
+            "url_search_keywords": [
+              "web development bootcamp",
+              "full stack developer course"
+            ],
+            "suggested_domains": [
+              "freecodecamp.org",
+              "coursera.org",
+              "udemy.com"
+            ],
+            "credibility_hint": "Platform"
+          }
+        ]
+      },
+      {
+        "career_name": "UX/UI Designer",
+        "match_percent": 85,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "UX Designer",
+          "UI Designer",
+          "Product Designer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Design Tools",
+            "gap_level": 30,
+            "how_to_close": "Learn Figma, Adobe XD, and Sketch through online tutorials"
+          },
+          {
+            "skill": "User Research",
+            "gap_level": 25,
+            "how_to_close": "Take UX research courses and practice user interviews"
+          },
+          {
+            "skill": "Prototyping",
+            "gap_level": 20,
+            "how_to_close": "Practice with Figma prototypes and user testing"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 400000,
+          "high": 1000000
+        },
+        "demand_score": 90,
+        "remote_ratio": 75,
+        "stress_level": 50,
+        "work_life_balance": 85,
+        "pros": [
+          "Creative work",
+          "Helping users",
+          "Good work-life balance",
+          "Growing field",
+          "Tech integration"
+        ],
+        "cons": [
+          "Subjective feedback",
+          "Client revisions",
+          "Need to stay updated with trends"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "UX Design Fundamentals",
+            "url_search_keywords": [
+              "UX design course",
+              "user experience design bootcamp"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "udemy.com",
+              "interaction-design.org"
+            ],
+            "credibility_hint": "Platform"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Software Engineer",
+      "match_percent": 80
+    },
+    "timeline_to_entry_months": 12,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T15:50:54.595Z"
+  },
+  "dashboard_1757781163757": {
+    "user_id": "user_1757669342108",
+    "timestamp": "2025-09-13T16:32:43.757Z",
+    "dashboard_id": "dashboard_1757781163757",
+    "profile_summary": "Based on your 15 survey responses, we've identified 3 career paths that align with your interests and skills. Your technical interests and problem-solving abilities position you well for software development and technology careers.",
+    "recommended_careers": [
+      {
+        "career_name": "Software Engineer",
+        "match_percent": 80,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "Junior Developer",
+          "Frontend Developer",
+          "Backend Developer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Programming Languages",
+            "gap_level": 25,
+            "how_to_close": "Start with Python or JavaScript, build projects"
+          },
+          {
+            "skill": "Problem Solving",
+            "gap_level": 15,
+            "how_to_close": "Practice coding challenges on LeetCode"
+          },
+          {
+            "skill": "System Design",
+            "gap_level": 35,
+            "how_to_close": "Study system design patterns and practice with real-world scenarios"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 500000,
+          "high": 1400000
+        },
+        "demand_score": 90,
+        "remote_ratio": 80,
+        "stress_level": 65,
+        "work_life_balance": 75,
+        "pros": [
+          "High demand",
+          "Excellent salary growth",
+          "Remote work options",
+          "Creative problem solving"
+        ],
+        "cons": [
+          "Long hours during deadlines",
+          "Constant learning required",
+          "Sitting for long periods"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Complete Web Development Bootcamp",
+            "url_search_keywords": [
+              "web development bootcamp",
+              "full stack developer course"
+            ],
+            "suggested_domains": [
+              "freecodecamp.org",
+              "coursera.org",
+              "udemy.com"
+            ],
+            "credibility_hint": "Platform"
+          }
+        ]
+      },
+      {
+        "career_name": "UX/UI Designer",
+        "match_percent": 85,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "UX Designer",
+          "UI Designer",
+          "Product Designer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Design Tools",
+            "gap_level": 30,
+            "how_to_close": "Learn Figma, Adobe XD, and Sketch through online tutorials"
+          },
+          {
+            "skill": "User Research",
+            "gap_level": 25,
+            "how_to_close": "Take UX research courses and practice user interviews"
+          },
+          {
+            "skill": "Prototyping",
+            "gap_level": 20,
+            "how_to_close": "Practice with Figma prototypes and user testing"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 400000,
+          "high": 1000000
+        },
+        "demand_score": 90,
+        "remote_ratio": 75,
+        "stress_level": 50,
+        "work_life_balance": 85,
+        "pros": [
+          "Creative work",
+          "Helping users",
+          "Good work-life balance",
+          "Growing field",
+          "Tech integration"
+        ],
+        "cons": [
+          "Subjective feedback",
+          "Client revisions",
+          "Need to stay updated with trends"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "UX Design Fundamentals",
+            "url_search_keywords": [
+              "UX design course",
+              "user experience design bootcamp"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "udemy.com",
+              "interaction-design.org"
+            ],
+            "credibility_hint": "Platform"
+          }
+        ]
+      },
+      {
+        "career_name": "Project Manager",
+        "match_percent": 70,
+        "trend": "stable",
+        "expected_entry_roles": [
+          "Project Coordinator",
+          "Assistant Project Manager",
+          "Scrum Master"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Project Management Tools",
+            "gap_level": 35,
+            "how_to_close": "Learn Jira, Asana, and Microsoft Project"
+          },
+          {
+            "skill": "Leadership",
+            "gap_level": 20,
+            "how_to_close": "Take leadership courses and practice team management"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 450000,
+          "high": 1000000
+        },
+        "demand_score": 80,
+        "remote_ratio": 60,
+        "stress_level": 70,
+        "work_life_balance": 65,
+        "pros": [
+          "People interaction",
+          "Leadership opportunities",
+          "Good salary",
+          "Transferable skills"
+        ],
+        "cons": [
+          "High responsibility",
+          "Stressful deadlines",
+          "Managing difficult stakeholders"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Project Management Professional (PMP) Certification",
+            "url_search_keywords": [
+              "PMP certification course",
+              "project management training"
+            ],
+            "suggested_domains": [
+              "pmi.org",
+              "coursera.org",
+              "udemy.com"
+            ],
+            "credibility_hint": "certification"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Software Engineer",
+      "match_percent": 80
+    },
+    "timeline_to_entry_months": 12,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T16:32:43.760Z"
+  },
+  "dashboard_1757783884552": {
+    "user_id": "user_1757669342108",
+    "timestamp": "2025-09-13T17:18:04.552Z",
+    "dashboard_id": "dashboard_1757783884552",
+    "profile_summary": "Based on your 21 survey responses, we've identified 3 career paths that align with your interests and skills. Your technical interests and problem-solving abilities position you well for software development and technology careers.",
+    "recommended_careers": [
+      {
+        "career_name": "Software Engineer",
+        "match_percent": 80,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "Junior Developer",
+          "Frontend Developer",
+          "Backend Developer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Programming Languages",
+            "gap_level": 25,
+            "how_to_close": "Start with Python or JavaScript, build projects"
+          },
+          {
+            "skill": "Problem Solving",
+            "gap_level": 15,
+            "how_to_close": "Practice coding challenges on LeetCode"
+          },
+          {
+            "skill": "System Design",
+            "gap_level": 35,
+            "how_to_close": "Study system design patterns and practice with real-world scenarios"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 500000,
+          "high": 1400000
+        },
+        "demand_score": 90,
+        "remote_ratio": 80,
+        "stress_level": 65,
+        "work_life_balance": 75,
+        "pros": [
+          "High demand",
+          "Excellent salary growth",
+          "Remote work options",
+          "Creative problem solving"
+        ],
+        "cons": [
+          "Long hours during deadlines",
+          "Constant learning required",
+          "Sitting for long periods"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Complete Web Development Bootcamp",
+            "url_search_keywords": [
+              "web development bootcamp",
+              "full stack developer course"
+            ],
+            "suggested_domains": [
+              "freecodecamp.org",
+              "coursera.org",
+              "udemy.com"
+            ],
+            "credibility_hint": "Platform"
+          }
+        ]
+      },
+      {
+        "career_name": "UX/UI Designer",
+        "match_percent": 85,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "UX Designer",
+          "UI Designer",
+          "Product Designer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Design Tools",
+            "gap_level": 30,
+            "how_to_close": "Learn Figma, Adobe XD, and Sketch through online tutorials"
+          },
+          {
+            "skill": "User Research",
+            "gap_level": 25,
+            "how_to_close": "Take UX research courses and practice user interviews"
+          },
+          {
+            "skill": "Prototyping",
+            "gap_level": 20,
+            "how_to_close": "Practice with Figma prototypes and user testing"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 400000,
+          "high": 1000000
+        },
+        "demand_score": 90,
+        "remote_ratio": 75,
+        "stress_level": 50,
+        "work_life_balance": 85,
+        "pros": [
+          "Creative work",
+          "Helping users",
+          "Good work-life balance",
+          "Growing field",
+          "Tech integration"
+        ],
+        "cons": [
+          "Subjective feedback",
+          "Client revisions",
+          "Need to stay updated with trends"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "UX Design Fundamentals",
+            "url_search_keywords": [
+              "UX design course",
+              "user experience design bootcamp"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "udemy.com",
+              "interaction-design.org"
+            ],
+            "credibility_hint": "Platform"
+          }
+        ]
+      },
+      {
+        "career_name": "Project Manager",
+        "match_percent": 70,
+        "trend": "stable",
+        "expected_entry_roles": [
+          "Project Coordinator",
+          "Assistant Project Manager",
+          "Scrum Master"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Project Management Tools",
+            "gap_level": 35,
+            "how_to_close": "Learn Jira, Asana, and Microsoft Project"
+          },
+          {
+            "skill": "Leadership",
+            "gap_level": 20,
+            "how_to_close": "Take leadership courses and practice team management"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 450000,
+          "high": 1000000
+        },
+        "demand_score": 80,
+        "remote_ratio": 60,
+        "stress_level": 70,
+        "work_life_balance": 65,
+        "pros": [
+          "People interaction",
+          "Leadership opportunities",
+          "Good salary",
+          "Transferable skills"
+        ],
+        "cons": [
+          "High responsibility",
+          "Stressful deadlines",
+          "Managing difficult stakeholders"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Project Management Professional (PMP) Certification",
+            "url_search_keywords": [
+              "PMP certification course",
+              "project management training"
+            ],
+            "suggested_domains": [
+              "pmi.org",
+              "coursera.org",
+              "udemy.com"
+            ],
+            "credibility_hint": "certification"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Software Engineer",
+      "match_percent": 80
+    },
+    "timeline_to_entry_months": 12,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T17:18:04.554Z"
+  },
+  "dashboard_1757789426023": {
+    "user_id": "user_1757669342108",
+    "timestamp": "2025-09-13T18:50:26.023Z",
+    "dashboard_id": "dashboard_1757789426023",
+    "profile_summary": "Based on your 25 survey responses, we've identified 3 career paths that align with your interests and skills. Your combination of technical skills and analytical thinking makes you well-suited for data-driven technology roles.",
+    "recommended_careers": [
+      {
+        "career_name": "Data Scientist",
+        "match_percent": 85,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "Junior Data Analyst",
+          "Data Science Intern",
+          "Business Analyst"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Python Programming",
+            "gap_level": 30,
+            "how_to_close": "Take Python courses and work on data analysis projects"
+          },
+          {
+            "skill": "Machine Learning",
+            "gap_level": 40,
+            "how_to_close": "Study ML algorithms and practice with Kaggle datasets"
+          },
+          {
+            "skill": "Statistics",
+            "gap_level": 25,
+            "how_to_close": "Take statistics courses and practice with real data"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 600000,
+          "high": 1500000
+        },
+        "demand_score": 95,
+        "remote_ratio": 75,
+        "stress_level": 60,
+        "work_life_balance": 70,
+        "pros": [
+          "High salary potential",
+          "Growing field",
+          "Diverse applications",
+          "Remote friendly"
+        ],
+        "cons": [
+          "Requires strong math skills",
+          "Competitive",
+          "Need to stay updated with new techniques"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Data Science Specialization",
+            "url_search_keywords": [
+              "data science course",
+              "machine learning bootcamp"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "edx.org",
+              "udacity.com"
+            ],
+            "credibility_hint": "University level"
+          }
+        ]
+      },
+      {
+        "career_name": "UX/UI Designer",
+        "match_percent": 85,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "UX Designer",
+          "UI Designer",
+          "Product Designer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Design Tools",
+            "gap_level": 30,
+            "how_to_close": "Learn Figma, Adobe XD, and Sketch through online tutorials"
+          },
+          {
+            "skill": "User Research",
+            "gap_level": 25,
+            "how_to_close": "Take UX research courses and practice user interviews"
+          },
+          {
+            "skill": "Prototyping",
+            "gap_level": 20,
+            "how_to_close": "Practice with Figma prototypes and user testing"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 400000,
+          "high": 1000000
+        },
+        "demand_score": 90,
+        "remote_ratio": 75,
+        "stress_level": 50,
+        "work_life_balance": 85,
+        "pros": [
+          "Creative work",
+          "Helping users",
+          "Good work-life balance",
+          "Growing field",
+          "Tech integration"
+        ],
+        "cons": [
+          "Subjective feedback",
+          "Client revisions",
+          "Need to stay updated with trends"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "UX Design Fundamentals",
+            "url_search_keywords": [
+              "UX design course",
+              "user experience design bootcamp"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "udemy.com",
+              "interaction-design.org"
+            ],
+            "credibility_hint": "Platform"
+          }
+        ]
+      },
+      {
+        "career_name": "Project Manager",
+        "match_percent": 70,
+        "trend": "stable",
+        "expected_entry_roles": [
+          "Project Coordinator",
+          "Assistant Project Manager",
+          "Scrum Master"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Project Management Tools",
+            "gap_level": 35,
+            "how_to_close": "Learn Jira, Asana, and Microsoft Project"
+          },
+          {
+            "skill": "Leadership",
+            "gap_level": 20,
+            "how_to_close": "Take leadership courses and practice team management"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 450000,
+          "high": 1000000
+        },
+        "demand_score": 80,
+        "remote_ratio": 60,
+        "stress_level": 70,
+        "work_life_balance": 65,
+        "pros": [
+          "People interaction",
+          "Leadership opportunities",
+          "Good salary",
+          "Transferable skills"
+        ],
+        "cons": [
+          "High responsibility",
+          "Stressful deadlines",
+          "Managing difficult stakeholders"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Project Management Professional (PMP) Certification",
+            "url_search_keywords": [
+              "PMP certification course",
+              "project management training"
+            ],
+            "suggested_domains": [
+              "pmi.org",
+              "coursera.org",
+              "udemy.com"
+            ],
+            "credibility_hint": "certification"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Data Scientist",
+      "match_percent": 85
+    },
+    "timeline_to_entry_months": 12,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T18:50:26.027Z"
+  },
+  "dashboard_1757790675377": {
+    "user_id": "user_1757669342108",
+    "timestamp": "2025-09-13T19:11:15.377Z",
+    "dashboard_id": "dashboard_1757790675377",
+    "profile_summary": "Based on your 31 survey responses, we've identified 3 career paths that align with your interests and skills. Your combination of technical skills and analytical thinking makes you well-suited for data-driven technology roles.",
+    "recommended_careers": [
+      {
+        "career_name": "Data Scientist",
+        "match_percent": 85,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "Junior Data Analyst",
+          "Data Science Intern",
+          "Business Analyst"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Python Programming",
+            "gap_level": 30,
+            "how_to_close": "Take Python courses and work on data analysis projects"
+          },
+          {
+            "skill": "Machine Learning",
+            "gap_level": 40,
+            "how_to_close": "Study ML algorithms and practice with Kaggle datasets"
+          },
+          {
+            "skill": "Statistics",
+            "gap_level": 25,
+            "how_to_close": "Take statistics courses and practice with real data"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 600000,
+          "high": 1500000
+        },
+        "demand_score": 95,
+        "remote_ratio": 75,
+        "stress_level": 60,
+        "work_life_balance": 70,
+        "pros": [
+          "High salary potential",
+          "Growing field",
+          "Diverse applications",
+          "Remote friendly"
+        ],
+        "cons": [
+          "Requires strong math skills",
+          "Competitive",
+          "Need to stay updated with new techniques"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Data Science Specialization",
+            "url_search_keywords": [
+              "data science course",
+              "machine learning bootcamp"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "edx.org",
+              "udacity.com"
+            ],
+            "credibility_hint": "University level"
+          }
+        ]
+      },
+      {
+        "career_name": "UX/UI Designer",
+        "match_percent": 85,
+        "trend": "rising",
+        "expected_entry_roles": [
+          "UX Designer",
+          "UI Designer",
+          "Product Designer"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Design Tools",
+            "gap_level": 30,
+            "how_to_close": "Learn Figma, Adobe XD, and Sketch through online tutorials"
+          },
+          {
+            "skill": "User Research",
+            "gap_level": 25,
+            "how_to_close": "Take UX research courses and practice user interviews"
+          },
+          {
+            "skill": "Prototyping",
+            "gap_level": 20,
+            "how_to_close": "Practice with Figma prototypes and user testing"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 400000,
+          "high": 1000000
+        },
+        "demand_score": 90,
+        "remote_ratio": 75,
+        "stress_level": 50,
+        "work_life_balance": 85,
+        "pros": [
+          "Creative work",
+          "Helping users",
+          "Good work-life balance",
+          "Growing field",
+          "Tech integration"
+        ],
+        "cons": [
+          "Subjective feedback",
+          "Client revisions",
+          "Need to stay updated with trends"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "UX Design Fundamentals",
+            "url_search_keywords": [
+              "UX design course",
+              "user experience design bootcamp"
+            ],
+            "suggested_domains": [
+              "coursera.org",
+              "udemy.com",
+              "interaction-design.org"
+            ],
+            "credibility_hint": "Platform"
+          }
+        ]
+      },
+      {
+        "career_name": "Project Manager",
+        "match_percent": 70,
+        "trend": "stable",
+        "expected_entry_roles": [
+          "Project Coordinator",
+          "Assistant Project Manager",
+          "Scrum Master"
+        ],
+        "skill_gap": [
+          {
+            "skill": "Project Management Tools",
+            "gap_level": 35,
+            "how_to_close": "Learn Jira, Asana, and Microsoft Project"
+          },
+          {
+            "skill": "Leadership",
+            "gap_level": 20,
+            "how_to_close": "Take leadership courses and practice team management"
+          }
+        ],
+        "salary_range_INR": {
+          "low": 450000,
+          "high": 1000000
+        },
+        "demand_score": 80,
+        "remote_ratio": 60,
+        "stress_level": 70,
+        "work_life_balance": 65,
+        "pros": [
+          "People interaction",
+          "Leadership opportunities",
+          "Good salary",
+          "Transferable skills"
+        ],
+        "cons": [
+          "High responsibility",
+          "Stressful deadlines",
+          "Managing difficult stakeholders"
+        ],
+        "resources": [
+          {
+            "type": "course",
+            "title": "Project Management Professional (PMP) Certification",
+            "url_search_keywords": [
+              "PMP certification course",
+              "project management training"
+            ],
+            "suggested_domains": [
+              "pmi.org",
+              "coursera.org",
+              "udemy.com"
+            ],
+            "credibility_hint": "certification"
+          }
+        ]
+      }
+    ],
+    "best_match_overall": {
+      "career_name": "Data Scientist",
+      "match_percent": 85
+    },
+    "timeline_to_entry_months": 12,
+    "weekly_update_hint": "Check for new job postings and skill development opportunities. Consider taking online courses to improve your skills.",
+    "history_comparison": {
+      "previous_dashboard_id": null,
+      "delta_summary": "First career assessment completed",
+      "improvements_suggested": [
+        "Complete skill assessments to identify specific strengths",
+        "Build portfolio projects to showcase your abilities",
+        "Network with professionals in your chosen field"
+      ]
+    },
+    "localization_keys": {
+      "profile_summary": "Based on your survey responses, we've identified career paths that align with your interests.",
+      "weekly_update_hint": "Check for new job postings and skill development opportunities."
+    },
+    "accessibility_recommendations": {
+      "high_contrast": "Use high contrast mode for better readability",
+      "screen_reader": "All content is screen reader friendly",
+      "keyboard_navigation": "Full keyboard navigation support available"
+    },
+    "created_at": "2025-09-13T19:11:15.380Z"
+  }
+}

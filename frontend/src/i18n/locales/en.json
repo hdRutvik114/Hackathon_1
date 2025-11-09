@@ -1,0 +1,549 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "refresh": "Refresh",
+    "save": "Save",
+    "cancel": "Cancel",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit",
+    "close": "Close",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "remove": "Remove",
+    "yes": "Yes",
+    "no": "No",
+    "ok": "OK",
+    "back": "Back",
+    "continue": "Continue",
+    "finish": "Finish",
+    "start": "Start",
+    "restart": "Restart",
+    "skip": "Skip",
+    "retry": "Retry",
+    "learnMore": "Learn More",
+    "getStarted": "Get Started",
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "signOut": "Sign Out",
+    "profile": "Profile",
+    "settings": "Settings",
+    "help": "Help",
+    "about": "About",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "language": "Language",
+    "theme": "Theme",
+    "darkMode": "Dark Mode",
+    "lightMode": "Light Mode"
+  },
+  "navigation": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "survey": "Survey",
+    "careers": "Careers",
+    "courses": "Courses",
+    "scholarships": "Scholarships",
+    "resources": "Resources",
+    "about": "About",
+    "contact": "Contact",
+    "test": "Test"
+  },
+  "home": {
+    "title": "Career Guidance Platform",
+    "subtitle": "Discover Your Perfect Career Path",
+    "description": "Take our comprehensive career assessment and get personalized recommendations for your future career.",
+    "hero": {
+      "title": "Discover Your",
+      "subtitle": "Perfect Career",
+      "description": "AI-powered career guidance that understands your interests, skills, and goals to recommend the best career paths for you.",
+      "startButton": "Start Your Journey",
+      "dashboardButton": "View Dashboard"
+    },
+    "features": {
+      "title": "Why Choose DeepSeek Career Guidance?",
+      "subtitle": "Our AI-powered platform provides personalized career recommendations based on your unique profile and current market trends.",
+      "personalized": {
+        "title": "Personalized Surveys",
+        "description": "Answer engaging, scenario-based questions designed to understand your interests, skills, and career goals."
+      },
+      "ai": {
+        "title": "AI-Powered Analysis",
+        "description": "Advanced AI analyzes your responses to provide accurate career matches and skill gap analysis."
+      },
+      "realTime": {
+        "title": "Real-Time Data",
+        "description": "Get up-to-date salary ranges, job market trends, and demand scores for each recommended career."
+      },
+      "interactive": {
+        "title": "Interactive Dashboard",
+        "description": "Explore careers with interactive sliders and see how your preferences affect career matches."
+      },
+      "multilingual": {
+        "title": "Multi-Language Support",
+        "description": "Available in English, Hindi, Kannada, and Malayalam with full accessibility features."
+      },
+      "tracking": {
+        "title": "Progress Tracking",
+        "description": "Track your career journey over time and see how your skills and interests evolve."
+      }
+    },
+    "cta": {
+      "title": "Ready to Find Your Dream Career?",
+      "description": "Take our comprehensive survey and discover career paths that match your personality, skills, and aspirations.",
+      "button": "Start Survey Now"
+    },
+    "getStarted": "Get Started",
+    "learnMore": "Learn More",
+    "testimonials": {
+      "title": "What Our Users Say",
+      "user1": {
+        "name": "Sarah Johnson",
+        "role": "Software Engineer",
+        "quote": "This platform helped me discover my passion for technology and guided me to the perfect career path."
+      },
+      "user2": {
+        "name": "Michael Chen",
+        "role": "Data Scientist",
+        "quote": "The personalized recommendations were spot-on. I found my dream job within 3 months!"
+      },
+      "user3": {
+        "name": "Emily Rodriguez",
+        "role": "UX Designer",
+        "quote": "The career assessment was incredibly accurate and the guidance was invaluable."
+      }
+    }
+  },
+  "survey": {
+    "title": "Career Assessment Survey",
+    "subtitle": "Answer a few questions to discover your ideal career path",
+    "footer": "Both surveys are completely free and take about 5-10 minutes to complete",
+    "beginner": {
+      "title": "Beginner Survey",
+      "description": "Perfect if you're just starting to explore career options. We'll help you discover what interests you most.",
+      "features": {
+        "basicAssessment": "Basic interest assessment",
+        "careerExploration": "Career exploration",
+        "questionCount": "~10-12 questions"
+      }
+    },
+    "experienced": {
+      "title": "Experienced Survey",
+      "description": "For those with work experience looking to pivot, advance, or explore new opportunities.",
+      "features": {
+        "skillsAssessment": "Skills assessment",
+        "careerTransition": "Career transition focus",
+        "questionCount": "~12-15 questions"
+      }
+    },
+    "progress": "Progress",
+    "question": "Question",
+    "of": "of",
+    "startSurvey": "Start Survey",
+    "nextQuestion": "Next Question",
+    "previousQuestion": "Previous Question",
+    "submitSurvey": "Submit Survey",
+    "restartSurvey": "Restart Survey",
+    "completeSurvey": "Complete Survey",
+    "surveyComplete": "Survey Complete!",
+    "thankYou": "Thank you for completing the survey!",
+    "generatingResults": "Generating your personalized career recommendations...",
+    "viewResults": "View Results",
+    "questions": {
+      "q1": {
+        "question": "What is your current educational level?",
+        "options": {
+          "high_school": "High School",
+          "bachelor": "Bachelor's Degree",
+          "master": "Master's Degree",
+          "phd": "PhD/Doctorate",
+          "other": "Other"
+        }
+      },
+      "q2": {
+        "question": "What is your primary area of interest?",
+        "options": {
+          "technology": "Technology",
+          "healthcare": "Healthcare",
+          "business": "Business",
+          "arts": "Arts & Design",
+          "science": "Science",
+          "education": "Education",
+          "other": "Other"
+        }
+      },
+      "q3": {
+        "question": "What type of work environment do you prefer?",
+        "options": {
+          "office": "Traditional Office",
+          "remote": "Remote Work",
+          "hybrid": "Hybrid (Office + Remote)",
+          "field": "Field Work",
+          "lab": "Laboratory",
+          "other": "Other"
+        }
+      },
+      "q4": {
+        "question": "What motivates you most in a career?",
+        "options": {
+          "money": "High Salary",
+          "impact": "Making a Difference",
+          "creativity": "Creative Expression",
+          "stability": "Job Security",
+          "growth": "Career Growth",
+          "flexibility": "Work-Life Balance"
+        }
+      },
+      "q5": {
+        "question": "How do you prefer to work?",
+        "options": {
+          "team": "In a Team",
+          "individual": "Independently",
+          "both": "Both Team and Individual",
+          "leadership": "Leading Others",
+          "collaborative": "Collaborative Projects"
+        }
+      },
+      "q6": {
+        "question": "What is your ideal work schedule?",
+        "options": {
+          "9to5": "9 AM - 5 PM",
+          "flexible": "Flexible Hours",
+          "part_time": "Part-time",
+          "shift": "Shift Work",
+          "freelance": "Freelance/Contract"
+        }
+      },
+      "q7": {
+        "question": "What type of challenges do you enjoy?",
+        "options": {
+          "technical": "Technical Problems",
+          "creative": "Creative Challenges",
+          "analytical": "Analytical Tasks",
+          "interpersonal": "People Management",
+          "strategic": "Strategic Planning",
+          "research": "Research & Development"
+        }
+      },
+      "q8": {
+        "question": "How important is work-life balance to you?",
+        "options": {
+          "very_important": "Very Important",
+          "important": "Important",
+          "moderate": "Moderately Important",
+          "less_important": "Less Important",
+          "not_important": "Not Important"
+        }
+      },
+      "q9": {
+        "question": "What is your preferred learning style?",
+        "options": {
+          "visual": "Visual Learning",
+          "auditory": "Auditory Learning",
+          "kinesthetic": "Hands-on Learning",
+          "reading": "Reading & Writing",
+          "mixed": "Mixed Learning Styles"
+        }
+      },
+      "q10": {
+        "question": "Where do you see yourself in 5 years?",
+        "options": {
+          "senior_role": "Senior Professional",
+          "management": "Management Position",
+          "entrepreneur": "Entrepreneur/Founder",
+          "expert": "Subject Matter Expert",
+          "consultant": "Independent Consultant",
+          "academic": "Academic/Research"
+        }
+      }
+    },
+    "sliders": {
+      "creativity": "Creativity",
+      "logic": "Logic",
+      "money": "Money",
+      "impact": "Impact",
+      "stability": "Stability",
+      "growth": "Growth",
+      "creative": "Creative",
+      "analytical": "Analytical",
+      "highSalary": "High Salary",
+      "socialImpact": "Social Impact",
+      "jobSecurity": "Job Security",
+      "fastGrowth": "Fast Growth"
+    },
+    "completing": "Completing...",
+    "saving": "Saving..."
+  },
+  "dashboard": {
+    "title": "Career Dashboard",
+    "subtitle": "Your personalized career guidance center",
+    "emptyState": {
+      "title": "Complete Your Career Assessment",
+      "description": "Take our comprehensive career assessment to unlock personalized career recommendations, market insights, and learning resources tailored just for you.",
+      "whatYouGet": "What You'll Get",
+      "features": {
+        "careerMatch": "Career Matching",
+        "careerMatchDesc": "AI-powered career recommendations based on your skills and interests",
+        "marketAnalysis": "Market Analysis",
+        "marketAnalysisDesc": "Real-time salary trends and job market insights",
+        "resources": "Learning Resources",
+        "resourcesDesc": "Personalized courses, scholarships, and career guidance"
+      },
+      "startSurvey": "Start Assessment"
+    },
+    "loading": {
+      "title": "Generating Your Dashboard",
+      "description": "Analyzing your responses and preparing personalized recommendations..."
+    },
+    "error": {
+      "title": "Unable to Load Dashboard",
+      "description": "We encountered an issue while generating your personalized career dashboard. Please try again.",
+      "retry": "Try Again"
+    },
+    "profileSummary": {
+      "title": "Profile Summary",
+      "subtitle": "Your career personality insights"
+    },
+    "bestMatch": {
+      "title": "Best Career Match",
+      "subtitle": "Perfect match based on your profile",
+      "compatibilityScore": "Compatibility Score",
+      "basedOn": "Based on your survey responses and career preferences"
+    },
+    "careerExplorer": {
+      "title": "Career Explorer",
+      "subtitle": "Fine-tune your career preferences",
+      "description": "Adjust these sliders to see how your preferences affect career matches in real-time"
+    },
+    "recommendedCareers": {
+      "title": "Recommended Careers",
+      "subtitle": "Personalized career matches based on your profile",
+      "careerOptions": "Career Options",
+      "activeField": "Active Field",
+      "matchScore": "Match Score",
+      "trends": {
+        "rising": "Rising Trend",
+        "stable": "Stable Market",
+        "declining": "Declining"
+      },
+      "entryRoles": "Entry Roles",
+      "salaryRange": "Salary Range (INR)",
+      "jobDemand": "Job Demand",
+      "workLifeBalance": "Work-Life Balance",
+      "remoteWork": "Remote Work",
+      "stressLevel": "Stress Level",
+      "pros": "Pros",
+      "cons": "Cons",
+      "findCourses": "Find Courses",
+      "scholarships": "Scholarships",
+      "fetchRealData": "Fetch Real Data",
+      "fetchingData": "Fetching Data...",
+      "realDataAvailable": "Real data available",
+      "scholarshipsCount": "scholarships",
+      "coursesCount": "courses"
+    },
+    "skillGapAnalysis": {
+      "title": "Skill Gap Analysis",
+      "subtitle": "Identify skills you need to develop",
+      "currentSkills": "Current Skills",
+      "requiredSkills": "Required Skills",
+      "skillLevel": "Skill Level",
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced",
+      "expert": "Expert"
+    },
+    "learningResources": {
+      "title": "Learning Resources",
+      "subtitle": "Courses and resources to advance your career",
+      "originalData": "Original Data",
+      "scrapedData": "Scraped Data",
+      "resourceSummary": "Resource Summary",
+      "totalResources": "Total Resources",
+      "courses": "Courses",
+      "scholarships": "Scholarships",
+      "educationalResources": "Educational Resources",
+      "fetchAllData": "Fetch All Real Data",
+      "fetchingAllData": "Fetching All Data...",
+      "courseDetails": {
+        "title": "Course Title",
+        "provider": "Provider",
+        "duration": "Duration",
+        "level": "Level",
+        "rating": "Rating",
+        "price": "Price",
+        "description": "Description",
+        "enroll": "Enroll Now",
+        "learnMore": "Learn More"
+      },
+      "scholarshipDetails": {
+        "title": "Scholarship Title",
+        "provider": "Provider",
+        "amount": "Amount",
+        "deadline": "Deadline",
+        "eligibility": "Eligibility",
+        "description": "Description",
+        "apply": "Apply Now",
+        "learnMore": "Learn More"
+      }
+    },
+    "marketAnalysis": {
+      "title": "Market Analysis",
+      "subtitle": "Industry trends and market insights",
+      "salaryTrends": "Salary Trends",
+      "marketDemand": "Market Demand",
+      "skillGapDistribution": "Skill Gap Distribution",
+      "marketTrendsOverTime": "Market Trends Over Time"
+    },
+    "timeline": {
+      "title": "Career Timeline",
+      "subtitle": "Your career development roadmap",
+      "phase": "Phase",
+      "duration": "Duration",
+      "milestones": "Milestones",
+      "skills": "Skills",
+      "resources": "Resources"
+    },
+    "historyComparison": {
+      "title": "History Comparison",
+      "subtitle": "Compare your career progress over time",
+      "previousAssessments": "Previous Assessments",
+      "improvement": "Improvement",
+      "consistency": "Consistency",
+      "trends": "Trends"
+    },
+    "weeklyUpdate": {
+      "title": "Weekly Update",
+      "subtitle": "Stay updated with the latest career insights",
+      "newOpportunities": "New Opportunities",
+      "marketChanges": "Market Changes",
+      "skillRecommendations": "Skill Recommendations",
+      "subscribe": "Subscribe to Updates"
+    },
+    "surveyAnswers": {
+      "title": "Survey Answers Summary",
+      "subtitle": "Review your survey responses",
+      "question": "Question",
+      "answer": "Answer"
+    }
+  },
+  "careerPath": {
+    "title": "Career Path Guide",
+    "subtitle": "Your step-by-step career progression",
+    "phases": {
+      "foundation": {
+        "title": "Foundation Phase",
+        "duration": "0-2 years",
+        "description": "Build fundamental skills and gain initial experience"
+      },
+      "development": {
+        "title": "Development Phase",
+        "duration": "2-5 years",
+        "description": "Develop specialized skills and take on more responsibilities"
+      },
+      "specialization": {
+        "title": "Specialization Phase",
+        "duration": "5-10 years",
+        "description": "Become an expert in your field and lead projects"
+      },
+      "expert": {
+        "title": "Expert Phase",
+        "duration": "10+ years",
+        "description": "Mentor others and drive innovation in your field"
+      }
+    },
+    "skills": "Skills",
+    "resources": "Resources",
+    "projects": "Projects",
+    "duration": "Duration",
+    "nextSteps": "Next Steps"
+  },
+  "careerMap": {
+    "title": "Career Map",
+    "subtitle": "Visual career progression pathways",
+    "nodes": "Career Nodes",
+    "connections": "Pathways",
+    "specializations": "Specializations",
+    "entryLevel": "Entry Level",
+    "midLevel": "Mid Level",
+    "seniorLevel": "Senior Level",
+    "expertLevel": "Expert Level",
+    "clickToExplore": "Click on any node to explore career details"
+  },
+  "skillTracker": {
+    "title": "Skill Progression Tracker",
+    "subtitle": "Track your skill development journey",
+    "currentLevel": "Current Level",
+    "targetLevel": "Target Level",
+    "progress": "Progress",
+    "projects": "Recommended Projects",
+    "learningPath": "Learning Path",
+    "certifications": "Certifications",
+    "experience": "Experience"
+  },
+  "test": {
+    "title": "API Testing & Logging Demo",
+    "subtitle": "Test all API endpoints with comprehensive logging",
+    "runApiTests": "Run API Tests",
+    "testCompleteFlow": "Test Complete Flow",
+    "test10Questions": "Test 10 Questions",
+    "testSliderFlow": "Test Slider Flow",
+    "clearResults": "Clear Results",
+    "instructions": {
+      "title": "Instructions",
+      "step1": "Click \"Run API Tests\" to test all individual API endpoints",
+      "step2": "Click \"Test Complete Flow\" to test the entire survey workflow",
+      "step3": "Open your browser's Developer Console (F12)",
+      "step4": "Watch the detailed logging for each API call",
+      "step5": "Check both the test results below and console logs"
+    },
+    "testResults": "Test Results",
+    "consoleFeatures": "Console Logging Features:",
+    "features": {
+      "request": "🚀 API REQUEST logs with unique IDs and timestamps",
+      "response": "✅ API RESPONSE logs with status and duration",
+      "error": "❌ API ERROR logs with detailed error information",
+      "grouped": "📋 Grouped logs for each API function",
+      "timing": "⏱️ Request timing and performance metrics"
+    },
+    "testApiCalls": "Test API Calls",
+    "testSurveyFlow": "Test Survey Flow",
+    "testDashboard": "Test Dashboard",
+    "debugInfo": "Debug Information",
+    "surveyState": "Survey State",
+    "dashboardState": "Dashboard State",
+    "apiStatus": "API Status"
+  },
+  "errors": {
+    "generic": "An error occurred. Please try again.",
+    "network": "Network error. Please check your connection.",
+    "server": "Server error. Please try again later.",
+    "notFound": "The requested resource was not found.",
+    "unauthorized": "You are not authorized to access this resource.",
+    "forbidden": "Access to this resource is forbidden.",
+    "validation": "Please check your input and try again.",
+    "timeout": "Request timed out. Please try again.",
+    "unknown": "An unknown error occurred."
+  },
+  "success": {
+    "saved": "Successfully saved!",
+    "updated": "Successfully updated!",
+    "deleted": "Successfully deleted!",
+    "created": "Successfully created!",
+    "submitted": "Successfully submitted!",
+    "completed": "Successfully completed!"
+  },
+  "languages": {
+    "en": "English",
+    "hi": "हिन्दी",
+    "kn": "ಕನ್ನಡ",
+    "ml": "മലയാളം"
+  }
+}

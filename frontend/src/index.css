@@ -1,0 +1,759 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--color-background, #F9FAFB);
+  color: var(--color-text-primary, #111827);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--color-background, #F9FAFB);
+  color: var(--color-text-primary, #111827);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Custom Slider Styles */
+.slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.slider::-webkit-slider-track {
+  background: #e5e7eb;
+  height: 8px;
+  border-radius: 4px;
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(59, 130, 246, 0.3);
+  transition: all 0.2s ease;
+}
+
+.slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
+}
+
+.slider::-moz-range-track {
+  background: #e5e7eb;
+  height: 8px;
+  border-radius: 4px;
+  border: none;
+}
+
+.slider::-moz-range-thumb {
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(59, 130, 246, 0.3);
+  transition: all 0.2s ease;
+  border: none;
+}
+
+.slider::-moz-range-thumb:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
+}
+
+.slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.slider-thumb::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 24px;
+  width: 24px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ffffff, #f8fafc);
+  border: 3px solid #3b82f6;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+  transition: all 0.2s ease;
+}
+
+.slider-thumb::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(59, 130, 246, 0.4);
+}
+
+.slider-thumb::-moz-range-thumb {
+  height: 24px;
+  width: 24px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ffffff, #f8fafc);
+  border: 3px solid #3b82f6;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+  transition: all 0.2s ease;
+}
+
+.slider-thumb::-moz-range-thumb:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(59, 130, 246, 0.4);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+}
+
+/* Smooth transitions for all elements */
+* {
+  transition: all 0.2s ease;
+}
+
+/* Custom shadow utilities */
+.shadow-3xl {
+  box-shadow: 0 35px 60px -12px rgba(0, 0, 0, 0.25);
+}
+
+/* Accessibility Patterns for Color-Blind Users */
+.pattern-diagonal-lines {
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 2px,
+    rgba(0,0,0,0.1) 2px,
+    rgba(0,0,0,0.1) 4px
+  );
+}
+
+.pattern-dots {
+  background-image: radial-gradient(
+    circle at 2px 2px,
+    rgba(0,0,0,0.15) 1px,
+    transparent 0
+  );
+  background-size: 6px 6px;
+}
+
+.pattern-crosshatch {
+  background-image: 
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      rgba(0,0,0,0.1) 2px,
+      rgba(0,0,0,0.1) 4px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 2px,
+      rgba(0,0,0,0.1) 2px,
+      rgba(0,0,0,0.1) 4px
+    );
+}
+
+.pattern-waves {
+  background-image: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0,0,0,0.1) 2px,
+    rgba(0,0,0,0.1) 4px
+  );
+  background-size: 8px 8px;
+}
+
+.pattern-diagonal-stripes {
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 3px,
+    rgba(0,0,0,0.1) 3px,
+    rgba(0,0,0,0.1) 6px
+  );
+}
+
+/* Color Blindness Modes - Comprehensive Color System */
+.color-blind-protanopia {
+  /* Primary Colors */
+  --color-primary: #06B6D4;
+  --color-primary-dark: #0891B2;
+  --color-primary-light: #67E8F9;
+  
+  /* Secondary Colors */
+  --color-secondary: #8B5CF6;
+  --color-secondary-dark: #7C3AED;
+  --color-secondary-light: #C4B5FD;
+  
+  /* Success Colors */
+  --color-success: #10B981;
+  --color-success-dark: #059669;
+  --color-success-light: #6EE7B7;
+  
+  /* Warning Colors */
+  --color-warning: #F59E0B;
+  --color-warning-dark: #D97706;
+  --color-warning-light: #FCD34D;
+  
+  /* Error Colors */
+  --color-error: #EF4444;
+  --color-error-dark: #DC2626;
+  --color-error-light: #FCA5A5;
+  
+  /* Info Colors */
+  --color-info: #06B6D4;
+  --color-info-dark: #0891B2;
+  --color-info-light: #67E8F9;
+  
+  /* Background Colors */
+  --color-background: #F9FAFB;
+  --color-background-secondary: #F3F4F6;
+  --color-background-tertiary: #E5E7EB;
+  
+  /* Text Colors */
+  --color-text-primary: #111827;
+  --color-text-secondary: #6B7280;
+  --color-text-tertiary: #9CA3AF;
+  
+  /* Border Colors */
+  --color-border: #D1D5DB;
+  --color-border-light: #E5E7EB;
+  --color-border-dark: #9CA3AF;
+  
+  /* Career Map Specific */
+  --color-entry: #10B981;
+  --color-mid: #06B6D4;
+  --color-senior: #8B5CF6;
+  --color-expert: #F59E0B;
+  --color-progression: #06B6D4;
+  --color-fast-track: #F59E0B;
+  --color-specialization: #8B5CF6;
+  
+  /* Layout Colors */
+  --color-card-bg: #ffffff;
+  --color-card-border: #e5e7eb;
+  --color-section-bg: #f9fafb;
+  --color-section-border: #e5e7eb;
+  --color-hover-bg: #f3f4f6;
+  --color-active-bg: #e5e7eb;
+  --color-shadow: rgba(6, 182, 212, 0.1);
+  --color-shadow-hover: rgba(6, 182, 212, 0.15);
+  --color-gradient-start: #06B6D4;
+  --color-gradient-end: #8B5CF6;
+  --color-glass-bg: rgba(255, 255, 255, 0.8);
+  --color-glass-border: rgba(6, 182, 212, 0.2);
+  
+  /* Global Colors */
+  --color-background: #F9FAFB;
+  --color-text-primary: #111827;
+  --color-text-secondary: #6B7280;
+  --color-text-tertiary: #9CA3AF;
+}
+
+.color-blind-deuteranopia {
+  /* Primary Colors */
+  --color-primary: #0EA5E9;
+  --color-primary-dark: #0284C7;
+  --color-primary-light: #7DD3FC;
+  
+  /* Secondary Colors */
+  --color-secondary: #6366F1;
+  --color-secondary-dark: #4F46E5;
+  --color-secondary-light: #A5B4FC;
+  
+  /* Success Colors */
+  --color-success: #14B8A6;
+  --color-success-dark: #0F766E;
+  --color-success-light: #5EEAD4;
+  
+  /* Warning Colors */
+  --color-warning: #EAB308;
+  --color-warning-dark: #CA8A04;
+  --color-warning-light: #FDE047;
+  
+  /* Error Colors */
+  --color-error: #EF4444;
+  --color-error-dark: #DC2626;
+  --color-error-light: #FCA5A5;
+  
+  /* Info Colors */
+  --color-info: #0EA5E9;
+  --color-info-dark: #0284C7;
+  --color-info-light: #7DD3FC;
+  
+  /* Background Colors */
+  --color-background: #F9FAFB;
+  --color-background-secondary: #F3F4F6;
+  --color-background-tertiary: #E5E7EB;
+  
+  /* Text Colors */
+  --color-text-primary: #111827;
+  --color-text-secondary: #6B7280;
+  --color-text-tertiary: #9CA3AF;
+  
+  /* Border Colors */
+  --color-border: #D1D5DB;
+  --color-border-light: #E5E7EB;
+  --color-border-dark: #9CA3AF;
+  
+  /* Career Map Specific */
+  --color-entry: #14B8A6;
+  --color-mid: #0EA5E9;
+  --color-senior: #6366F1;
+  --color-expert: #EAB308;
+  --color-progression: #0EA5E9;
+  --color-fast-track: #F59E0B;
+  --color-specialization: #6366F1;
+  
+  /* Layout Colors */
+  --color-card-bg: #ffffff;
+  --color-card-border: #e5e7eb;
+  --color-section-bg: #f9fafb;
+  --color-section-border: #e5e7eb;
+  --color-hover-bg: #f3f4f6;
+  --color-active-bg: #e5e7eb;
+  --color-shadow: rgba(14, 165, 233, 0.1);
+  --color-shadow-hover: rgba(14, 165, 233, 0.15);
+  --color-gradient-start: #0EA5E9;
+  --color-gradient-end: #6366F1;
+  --color-glass-bg: rgba(255, 255, 255, 0.8);
+  --color-glass-border: rgba(14, 165, 233, 0.2);
+  
+  /* Global Colors */
+  --color-background: #F0F9FF;
+  --color-text-primary: #0F172A;
+  --color-text-secondary: #475569;
+  --color-text-tertiary: #64748B;
+}
+
+.color-blind-tritanopia {
+  /* Primary Colors */
+  --color-primary: #3B82F6;
+  --color-primary-dark: #2563EB;
+  --color-primary-light: #93C5FD;
+  
+  /* Secondary Colors */
+  --color-secondary: #EC4899;
+  --color-secondary-dark: #DB2777;
+  --color-secondary-light: #F9A8D4;
+  
+  /* Success Colors */
+  --color-success: #10B981;
+  --color-success-dark: #059669;
+  --color-success-light: #6EE7B7;
+  
+  /* Warning Colors */
+  --color-warning: #F59E0B;
+  --color-warning-dark: #D97706;
+  --color-warning-light: #FCD34D;
+  
+  /* Error Colors */
+  --color-error: #EF4444;
+  --color-error-dark: #DC2626;
+  --color-error-light: #FCA5A5;
+  
+  /* Info Colors */
+  --color-info: #3B82F6;
+  --color-info-dark: #2563EB;
+  --color-info-light: #93C5FD;
+  
+  /* Background Colors */
+  --color-background: #F9FAFB;
+  --color-background-secondary: #F3F4F6;
+  --color-background-tertiary: #E5E7EB;
+  
+  /* Text Colors */
+  --color-text-primary: #111827;
+  --color-text-secondary: #6B7280;
+  --color-text-tertiary: #9CA3AF;
+  
+  /* Border Colors */
+  --color-border: #D1D5DB;
+  --color-border-light: #E5E7EB;
+  --color-border-dark: #9CA3AF;
+  
+  /* Career Map Specific */
+  --color-entry: #10B981;
+  --color-mid: #3B82F6;
+  --color-senior: #EC4899;
+  --color-expert: #EF4444;
+  --color-progression: #3B82F6;
+  --color-fast-track: #F59E0B;
+  --color-specialization: #EC4899;
+  
+  /* Layout Colors */
+  --color-card-bg: #ffffff;
+  --color-card-border: #e5e7eb;
+  --color-section-bg: #f9fafb;
+  --color-section-border: #e5e7eb;
+  --color-hover-bg: #f3f4f6;
+  --color-active-bg: #e5e7eb;
+  --color-shadow: rgba(59, 130, 246, 0.1);
+  --color-shadow-hover: rgba(59, 130, 246, 0.15);
+  --color-gradient-start: #3B82F6;
+  --color-gradient-end: #EC4899;
+  --color-glass-bg: rgba(255, 255, 255, 0.8);
+  --color-glass-border: rgba(59, 130, 246, 0.2);
+  
+  /* Global Colors */
+  --color-background: #FEF7FF;
+  --color-text-primary: #1E1B4B;
+  --color-text-secondary: #5B21B6;
+  --color-text-tertiary: #7C3AED;
+}
+
+/* High Contrast Mode */
+.high-contrast {
+  --color-background: #000000;
+  --color-text: #FFFFFF;
+  --color-accent: #FFD700;
+  --color-border: #FFFFFF;
+}
+
+.high-contrast .bg-white {
+  background-color: #000000 !important;
+  color: #FFFFFF !important;
+}
+
+.high-contrast .text-gray-900 {
+  color: #FFFFFF !important;
+}
+
+.high-contrast .text-gray-700 {
+  color: #E5E5E5 !important;
+}
+
+.high-contrast .text-gray-500 {
+  color: #CCCCCC !important;
+}
+
+.high-contrast .border-gray-200 {
+  border-color: #FFFFFF !important;
+}
+
+/* Large Text Mode */
+.large-text {
+  font-size: 1.125rem;
+}
+
+.large-text .text-sm {
+  font-size: 1rem;
+}
+
+.large-text .text-lg {
+  font-size: 1.25rem;
+}
+
+.large-text .text-xl {
+  font-size: 1.5rem;
+}
+
+.large-text .text-2xl {
+  font-size: 1.875rem;
+}
+
+.large-text .text-3xl {
+  font-size: 2.25rem;
+}
+
+/* Pattern Overlays */
+.patterns-enabled .pattern-diagonal-lines {
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 2px,
+    rgba(0,0,0,0.2) 2px,
+    rgba(0,0,0,0.2) 4px
+  );
+}
+
+.patterns-enabled .pattern-dots {
+  background-image: radial-gradient(
+    circle at 2px 2px,
+    rgba(0,0,0,0.2) 1px,
+    transparent 0
+  );
+  background-size: 6px 6px;
+}
+
+.patterns-enabled .pattern-crosshatch {
+  background-image: 
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      rgba(0,0,0,0.2) 2px,
+      rgba(0,0,0,0.2) 4px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 2px,
+      rgba(0,0,0,0.2) 2px,
+      rgba(0,0,0,0.2) 4px
+    );
+}
+
+.patterns-enabled .pattern-waves {
+  background-image: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0,0,0,0.2) 2px,
+    rgba(0,0,0,0.2) 4px
+  );
+  background-size: 8px 8px;
+}
+
+.patterns-enabled .pattern-diagonal-stripes {
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 3px,
+    rgba(0,0,0,0.2) 3px,
+    rgba(0,0,0,0.2) 6px
+  );
+}
+
+/* Color Blindness Utility Classes */
+.color-blind-protanopia .text-primary { color: var(--color-primary) !important; }
+.color-blind-protanopia .text-secondary { color: var(--color-secondary) !important; }
+.color-blind-protanopia .text-success { color: var(--color-success) !important; }
+.color-blind-protanopia .text-warning { color: var(--color-warning) !important; }
+.color-blind-protanopia .text-error { color: var(--color-error) !important; }
+.color-blind-protanopia .text-info { color: var(--color-info) !important; }
+
+.color-blind-protanopia .bg-primary { background-color: var(--color-primary) !important; }
+.color-blind-protanopia .bg-secondary { background-color: var(--color-secondary) !important; }
+.color-blind-protanopia .bg-success { background-color: var(--color-success) !important; }
+.color-blind-protanopia .bg-warning { background-color: var(--color-warning) !important; }
+.color-blind-protanopia .bg-error { background-color: var(--color-error) !important; }
+.color-blind-protanopia .bg-info { background-color: var(--color-info) !important; }
+
+.color-blind-protanopia .border-primary { border-color: var(--color-primary) !important; }
+.color-blind-protanopia .border-secondary { border-color: var(--color-secondary) !important; }
+.color-blind-protanopia .border-success { border-color: var(--color-success) !important; }
+.color-blind-protanopia .border-warning { border-color: var(--color-warning) !important; }
+.color-blind-protanopia .border-error { border-color: var(--color-error) !important; }
+.color-blind-protanopia .border-info { border-color: var(--color-info) !important; }
+
+.color-blind-deuteranopia .text-primary { color: var(--color-primary) !important; }
+.color-blind-deuteranopia .text-secondary { color: var(--color-secondary) !important; }
+.color-blind-deuteranopia .text-success { color: var(--color-success) !important; }
+.color-blind-deuteranopia .text-warning { color: var(--color-warning) !important; }
+.color-blind-deuteranopia .text-error { color: var(--color-error) !important; }
+.color-blind-deuteranopia .text-info { color: var(--color-info) !important; }
+
+.color-blind-deuteranopia .bg-primary { background-color: var(--color-primary) !important; }
+.color-blind-deuteranopia .bg-secondary { background-color: var(--color-secondary) !important; }
+.color-blind-deuteranopia .bg-success { background-color: var(--color-success) !important; }
+.color-blind-deuteranopia .bg-warning { background-color: var(--color-warning) !important; }
+.color-blind-deuteranopia .bg-error { background-color: var(--color-error) !important; }
+.color-blind-deuteranopia .bg-info { background-color: var(--color-info) !important; }
+
+.color-blind-deuteranopia .border-primary { border-color: var(--color-primary) !important; }
+.color-blind-deuteranopia .border-secondary { border-color: var(--color-secondary) !important; }
+.color-blind-deuteranopia .border-success { border-color: var(--color-success) !important; }
+.color-blind-deuteranopia .border-warning { border-color: var(--color-warning) !important; }
+.color-blind-deuteranopia .border-error { border-color: var(--color-error) !important; }
+.color-blind-deuteranopia .border-info { border-color: var(--color-info) !important; }
+
+.color-blind-tritanopia .text-primary { color: var(--color-primary) !important; }
+.color-blind-tritanopia .text-secondary { color: var(--color-secondary) !important; }
+.color-blind-tritanopia .text-success { color: var(--color-success) !important; }
+.color-blind-tritanopia .text-warning { color: var(--color-warning) !important; }
+.color-blind-tritanopia .text-error { color: var(--color-error) !important; }
+.color-blind-tritanopia .text-info { color: var(--color-info) !important; }
+
+.color-blind-tritanopia .bg-primary { background-color: var(--color-primary) !important; }
+.color-blind-tritanopia .bg-secondary { background-color: var(--color-secondary) !important; }
+.color-blind-tritanopia .bg-success { background-color: var(--color-success) !important; }
+.color-blind-tritanopia .bg-warning { background-color: var(--color-warning) !important; }
+.color-blind-tritanopia .bg-error { background-color: var(--color-error) !important; }
+.color-blind-tritanopia .bg-info { background-color: var(--color-info) !important; }
+
+.color-blind-tritanopia .border-primary { border-color: var(--color-primary) !important; }
+.color-blind-tritanopia .border-secondary { border-color: var(--color-secondary) !important; }
+.color-blind-tritanopia .border-success { border-color: var(--color-success) !important; }
+.color-blind-tritanopia .border-warning { border-color: var(--color-warning) !important; }
+.color-blind-tritanopia .border-error { border-color: var(--color-error) !important; }
+.color-blind-tritanopia .border-info { border-color: var(--color-info) !important; }
+
+/* Specific Component Color Overrides */
+.color-blind-protanopia .bg-blue-500 { background-color: var(--color-primary) !important; }
+.color-blind-protanopia .bg-blue-600 { background-color: var(--color-primary-dark) !important; }
+.color-blind-protanopia .bg-purple-500 { background-color: var(--color-secondary) !important; }
+.color-blind-protanopia .bg-purple-600 { background-color: var(--color-secondary-dark) !important; }
+.color-blind-protanopia .bg-green-500 { background-color: var(--color-success) !important; }
+.color-blind-protanopia .bg-green-600 { background-color: var(--color-success-dark) !important; }
+.color-blind-protanopia .bg-yellow-500 { background-color: var(--color-warning) !important; }
+.color-blind-protanopia .bg-yellow-600 { background-color: var(--color-warning-dark) !important; }
+.color-blind-protanopia .bg-red-500 { background-color: var(--color-error) !important; }
+.color-blind-protanopia .bg-red-600 { background-color: var(--color-error-dark) !important; }
+
+.color-blind-deuteranopia .bg-blue-500 { background-color: var(--color-primary) !important; }
+.color-blind-deuteranopia .bg-blue-600 { background-color: var(--color-primary-dark) !important; }
+.color-blind-deuteranopia .bg-purple-500 { background-color: var(--color-secondary) !important; }
+.color-blind-deuteranopia .bg-purple-600 { background-color: var(--color-secondary-dark) !important; }
+.color-blind-deuteranopia .bg-green-500 { background-color: var(--color-success) !important; }
+.color-blind-deuteranopia .bg-green-600 { background-color: var(--color-success-dark) !important; }
+.color-blind-deuteranopia .bg-yellow-500 { background-color: var(--color-warning) !important; }
+.color-blind-deuteranopia .bg-yellow-600 { background-color: var(--color-warning-dark) !important; }
+.color-blind-deuteranopia .bg-red-500 { background-color: var(--color-error) !important; }
+.color-blind-deuteranopia .bg-red-600 { background-color: var(--color-error-dark) !important; }
+
+.color-blind-tritanopia .bg-blue-500 { background-color: var(--color-primary) !important; }
+.color-blind-tritanopia .bg-blue-600 { background-color: var(--color-primary-dark) !important; }
+.color-blind-tritanopia .bg-purple-500 { background-color: var(--color-secondary) !important; }
+.color-blind-tritanopia .bg-purple-600 { background-color: var(--color-secondary-dark) !important; }
+.color-blind-tritanopia .bg-green-500 { background-color: var(--color-success) !important; }
+.color-blind-tritanopia .bg-green-600 { background-color: var(--color-success-dark) !important; }
+.color-blind-tritanopia .bg-yellow-500 { background-color: var(--color-warning) !important; }
+.color-blind-tritanopia .bg-yellow-600 { background-color: var(--color-warning-dark) !important; }
+.color-blind-tritanopia .bg-red-500 { background-color: var(--color-error) !important; }
+.color-blind-tritanopia .bg-red-600 { background-color: var(--color-error-dark) !important; }
+
+/* Text Color Overrides */
+.color-blind-protanopia .text-blue-600 { color: var(--color-primary) !important; }
+.color-blind-protanopia .text-blue-700 { color: var(--color-primary-dark) !important; }
+.color-blind-protanopia .text-purple-600 { color: var(--color-secondary) !important; }
+.color-blind-protanopia .text-purple-700 { color: var(--color-secondary-dark) !important; }
+.color-blind-protanopia .text-green-600 { color: var(--color-success) !important; }
+.color-blind-protanopia .text-green-700 { color: var(--color-success-dark) !important; }
+.color-blind-protanopia .text-yellow-600 { color: var(--color-warning) !important; }
+.color-blind-protanopia .text-yellow-700 { color: var(--color-warning-dark) !important; }
+.color-blind-protanopia .text-red-600 { color: var(--color-error) !important; }
+.color-blind-protanopia .text-red-700 { color: var(--color-error-dark) !important; }
+
+.color-blind-deuteranopia .text-blue-600 { color: var(--color-primary) !important; }
+.color-blind-deuteranopia .text-blue-700 { color: var(--color-primary-dark) !important; }
+.color-blind-deuteranopia .text-purple-600 { color: var(--color-secondary) !important; }
+.color-blind-deuteranopia .text-purple-700 { color: var(--color-secondary-dark) !important; }
+.color-blind-deuteranopia .text-green-600 { color: var(--color-success) !important; }
+.color-blind-deuteranopia .text-green-700 { color: var(--color-success-dark) !important; }
+.color-blind-deuteranopia .text-yellow-600 { color: var(--color-warning) !important; }
+.color-blind-deuteranopia .text-yellow-700 { color: var(--color-warning-dark) !important; }
+.color-blind-deuteranopia .text-red-600 { color: var(--color-error) !important; }
+.color-blind-deuteranopia .text-red-700 { color: var(--color-error-dark) !important; }
+
+.color-blind-tritanopia .text-blue-600 { color: var(--color-primary) !important; }
+.color-blind-tritanopia .text-blue-700 { color: var(--color-primary-dark) !important; }
+.color-blind-tritanopia .text-purple-600 { color: var(--color-secondary) !important; }
+.color-blind-tritanopia .text-purple-700 { color: var(--color-secondary-dark) !important; }
+.color-blind-tritanopia .text-green-600 { color: var(--color-success) !important; }
+.color-blind-tritanopia .text-green-700 { color: var(--color-success-dark) !important; }
+.color-blind-tritanopia .text-yellow-600 { color: var(--color-warning) !important; }
+.color-blind-tritanopia .text-yellow-700 { color: var(--color-warning-dark) !important; }
+.color-blind-tritanopia .text-red-600 { color: var(--color-error) !important; }
+.color-blind-tritanopia .text-red-700 { color: var(--color-error-dark) !important; }
+
+/* Layout Color Overrides */
+.color-blind-protanopia .bg-white { background-color: var(--color-card-bg) !important; }
+.color-blind-protanopia .bg-gray-50 { background-color: var(--color-section-bg) !important; }
+.color-blind-protanopia .bg-gray-100 { background-color: var(--color-hover-bg) !important; }
+.color-blind-protanopia .bg-gray-200 { background-color: var(--color-active-bg) !important; }
+.color-blind-protanopia .border-gray-200 { border-color: var(--color-card-border) !important; }
+.color-blind-protanopia .border-gray-300 { border-color: var(--color-section-border) !important; }
+.color-blind-protanopia .shadow-lg { box-shadow: 0 10px 15px -3px var(--color-shadow) !important; }
+.color-blind-protanopia .shadow-xl { box-shadow: 0 20px 25px -5px var(--color-shadow) !important; }
+.color-blind-protanopia .shadow-2xl { box-shadow: 0 25px 50px -12px var(--color-shadow-hover) !important; }
+
+.color-blind-deuteranopia .bg-white { background-color: var(--color-card-bg) !important; }
+.color-blind-deuteranopia .bg-gray-50 { background-color: var(--color-section-bg) !important; }
+.color-blind-deuteranopia .bg-gray-100 { background-color: var(--color-hover-bg) !important; }
+.color-blind-deuteranopia .bg-gray-200 { background-color: var(--color-active-bg) !important; }
+.color-blind-deuteranopia .border-gray-200 { border-color: var(--color-card-border) !important; }
+.color-blind-deuteranopia .border-gray-300 { border-color: var(--color-section-border) !important; }
+.color-blind-deuteranopia .shadow-lg { box-shadow: 0 10px 15px -3px var(--color-shadow) !important; }
+.color-blind-deuteranopia .shadow-xl { box-shadow: 0 20px 25px -5px var(--color-shadow) !important; }
+.color-blind-deuteranopia .shadow-2xl { box-shadow: 0 25px 50px -12px var(--color-shadow-hover) !important; }
+
+.color-blind-tritanopia .bg-white { background-color: var(--color-card-bg) !important; }
+.color-blind-tritanopia .bg-gray-50 { background-color: var(--color-section-bg) !important; }
+.color-blind-tritanopia .bg-gray-100 { background-color: var(--color-hover-bg) !important; }
+.color-blind-tritanopia .bg-gray-200 { background-color: var(--color-active-bg) !important; }
+.color-blind-tritanopia .border-gray-200 { border-color: var(--color-card-border) !important; }
+.color-blind-tritanopia .border-gray-300 { border-color: var(--color-section-border) !important; }
+.color-blind-tritanopia .shadow-lg { box-shadow: 0 10px 15px -3px var(--color-shadow) !important; }
+.color-blind-tritanopia .shadow-xl { box-shadow: 0 20px 25px -5px var(--color-shadow) !important; }
+.color-blind-tritanopia .shadow-2xl { box-shadow: 0 25px 50px -12px var(--color-shadow-hover) !important; }
+
+/* Global Element Color Overrides */
+.color-blind-protanopia * {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease !important;
+}
+
+.color-blind-deuteranopia * {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease !important;
+}
+
+.color-blind-tritanopia * {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease !important;
+}
+
+/* Global Background Overrides */
+.color-blind-protanopia .bg-gray-50 { background-color: var(--color-section-bg) !important; }
+.color-blind-protanopia .bg-gray-100 { background-color: var(--color-hover-bg) !important; }
+.color-blind-protanopia .bg-gray-200 { background-color: var(--color-active-bg) !important; }
+.color-blind-protanopia .bg-gray-300 { background-color: var(--color-active-bg) !important; }
+.color-blind-protanopia .bg-gray-400 { background-color: var(--color-active-bg) !important; }
+.color-blind-protanopia .bg-gray-500 { background-color: var(--color-text-secondary) !important; }
+.color-blind-protanopia .bg-gray-600 { background-color: var(--color-text-primary) !important; }
+.color-blind-protanopia .bg-gray-700 { background-color: var(--color-text-primary) !important; }
+.color-blind-protanopia .bg-gray-800 { background-color: var(--color-text-primary) !important; }
+.color-blind-protanopia .bg-gray-900 { background-color: var(--color-text-primary) !important; }
+
+.color-blind-deuteranopia .bg-gray-50 { background-color: var(--color-section-bg) !important; }
+.color-blind-deuteranopia .bg-gray-100 { background-color: var(--color-hover-bg) !important; }
+.color-blind-deuteranopia .bg-gray-200 { background-color: var(--color-active-bg) !important; }
+.color-blind-deuteranopia .bg-gray-300 { background-color: var(--color-active-bg) !important; }
+.color-blind-deuteranopia .bg-gray-400 { background-color: var(--color-active-bg) !important; }
+.color-blind-deuteranopia .bg-gray-500 { background-color: var(--color-text-secondary) !important; }
+.color-blind-deuteranopia .bg-gray-600 { background-color: var(--color-text-primary) !important; }
+.color-blind-deuteranopia .bg-gray-700 { background-color: var(--color-text-primary) !important; }
+.color-blind-deuteranopia .bg-gray-800 { background-color: var(--color-text-primary) !important; }
+.color-blind-deuteranopia .bg-gray-900 { background-color: var(--color-text-primary) !important; }
+
+.color-blind-tritanopia .bg-gray-50 { background-color: var(--color-section-bg) !important; }
+.color-blind-tritanopia .bg-gray-100 { background-color: var(--color-hover-bg) !important; }
+.color-blind-tritanopia .bg-gray-200 { background-color: var(--color-active-bg) !important; }
+.color-blind-tritanopia .bg-gray-300 { background-color: var(--color-active-bg) !important; }
+.color-blind-tritanopia .bg-gray-400 { background-color: var(--color-active-bg) !important; }
+.color-blind-tritanopia .bg-gray-500 { background-color: var(--color-text-secondary) !important; }
+.color-blind-tritanopia .bg-gray-600 { background-color: var(--color-text-primary) !important; }
+.color-blind-tritanopia .bg-gray-700 { background-color: var(--color-text-primary) !important; }
+.color-blind-tritanopia .bg-gray-800 { background-color: var(--color-text-primary) !important; }
+.color-blind-tritanopia .bg-gray-900 { background-color: var(--color-text-primary) !important; }

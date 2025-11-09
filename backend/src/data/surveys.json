@@ -1,0 +1,70 @@
+{
+  "66850c54-e3ae-452d-90bf-028e91df4067": {
+    "survey_id": "66850c54-e3ae-452d-90bf-028e91df4067",
+    "user_id": "user_1757833177838",
+    "survey_type": "beginner",
+    "language": "en",
+    "status": "active",
+    "created_at": "2025-09-14T06:59:37.881Z",
+    "last_updated": "2025-09-14T06:59:37.881Z",
+    "answers": [],
+    "current_question_index": 0,
+    "total_questions": 3,
+    "metadata": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Mobile Safari/537.36",
+      "ip_address": "::1",
+      "session_start_time": 1757833177857
+    }
+  },
+  "1eb7b797-4dc7-484f-b0af-5bdb4aa06ac7": {
+    "survey_id": "1eb7b797-4dc7-484f-b0af-5bdb4aa06ac7",
+    "user_id": "user_1757833186024",
+    "survey_type": "beginner",
+    "language": "en",
+    "status": "active",
+    "created_at": "2025-09-14T06:59:46.038Z",
+    "last_updated": "2025-09-14T06:59:46.038Z",
+    "answers": [],
+    "current_question_index": 0,
+    "total_questions": 3,
+    "metadata": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Mobile Safari/537.36",
+      "ip_address": "::1",
+      "session_start_time": 1757833186033
+    }
+  },
+  "2d5b76cb-8690-4a23-b41b-b9475e098c7e": {
+    "survey_id": "2d5b76cb-8690-4a23-b41b-b9475e098c7e",
+    "user_id": "test123",
+    "survey_type": "beginner",
+    "language": "en",
+    "status": "active",
+    "created_at": "2025-09-14T07:03:30.390Z",
+    "last_updated": "2025-09-14T07:03:30.390Z",
+    "answers": [],
+    "current_question_index": 0,
+    "total_questions": 3,
+    "metadata": {
+      "user_agent": "curl/8.12.1",
+      "ip_address": "::1",
+      "session_start_time": 1757833410379
+    }
+  },
+  "b83fd4e0-18bd-4e07-a447-4bbf8188c7c3": {
+    "survey_id": "b83fd4e0-18bd-4e07-a447-4bbf8188c7c3",
+    "user_id": "test123",
+    "survey_type": "beginner",
+    "language": "en",
+    "status": "active",
+    "created_at": "2025-09-14T07:06:07.236Z",
+    "last_updated": "2025-09-14T07:06:07.236Z",
+    "answers": [],
+    "current_question_index": 0,
+    "total_questions": 3,
+    "metadata": {
+      "user_agent": "curl/8.12.1",
+      "ip_address": "::1",
+      "session_start_time": 1757833567234
+    }
+  }
+}
